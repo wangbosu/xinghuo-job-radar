@@ -1,5 +1,149 @@
 [
   {
+    "dedup_key": "7322696b947d09d2",
+    "source_id": "gov-mohrss",
+    "company_name": "上海迅赞供应链科技有限公司",
+    "title": "供应链管培生",
+    "location": "云南省嘉定区",
+    "official_url": "https://ynsjyj.cn/#/indexZp/positionInfo?acb210=347054078182310924&aab001=347047854433615872",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 77
+  },
+  {
+    "dedup_key": "f959843928a1d981",
+    "source_id": "gov-mohrss",
+    "company_name": "华菱安赛乐米塔尔汽车板有限公司",
+    "title": "机械工程师（储备）",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=34057676",
+    "first_seen": "2026-11-25T05:25:24.283624+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "e798cc291380ab0c",
+    "source_id": "edu-sysu",
+    "company_name": "2027届教师招聘公告合集（持续更新）",
+    "title": "2027届教师招聘公告合集（持续更新）",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/997451",
+    "first_seen": "2026-11-18T04:17:40.579163+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "816acb494a505c96",
+    "source_id": "gov-mohrss",
+    "company_name": "中交海峰风电发展股份有限公司上海分公司",
+    "title": "项目商务管理岗",
+    "location": "上海市徐汇区",
+    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=3117187",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 73
+  },
+  {
+    "dedup_key": "223df0128c715602",
+    "source_id": "edu-sysu",
+    "company_name": "江西金融租赁股份有限公司  2027校园招聘公告",
+    "title": "江西金融租赁股份有限公司  2027校园招聘公告",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/997982",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 69
+  },
+  {
+    "dedup_key": "06b8ffe7f420343e",
+    "source_id": "gov-mohrss",
+    "company_name": "湖南湘江研究院有限责任公司",
+    "title": "咨询顾问",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=36958441",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 63
+  },
+  {
+    "dedup_key": "052d494ddce23c7e",
+    "source_id": "gov-mohrss",
+    "company_name": "上海蓝色光标数据科技集团有限公司",
+    "title": "AI创作者",
+    "location": "上海市徐汇区",
+    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=3117348",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 42
+  },
+  {
+    "dedup_key": "fbc54c2b4aba4fdf",
+    "source_id": "gov-mohrss",
+    "company_name": "科力普科技集团股份有限公司",
+    "title": "高管助理",
+    "location": "上海市徐汇区",
+    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=3117205",
+    "first_seen": "2026-11-27T05:01:22.506184+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 36
+  },
+  {
+    "dedup_key": "d9005d3c38aff0bb",
+    "source_id": "gov-mohrss",
+    "company_name": "台州友丰塑业有限公司",
+    "title": "外贸业务员",
+    "location": "浙江省三门县",
+    "official_url": "https://www.zjhr.com/010/client/index7.jsp?column1=8a129366a1f491f501a1f66e2c0b69f3&column2=1&t=1574133601459",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "7ec09049cf2cda4c",
+    "source_id": "gov-mohrss",
+    "company_name": "上海中公教育科技有限公司",
+    "title": "讲师",
+    "location": "云南省杨浦区",
+    "official_url": "https://ynsjyj.cn/#/indexZp/positionInfo?acb210=347054078148494385&aab001=347047790490425359",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 26
+  },
+  {
+    "dedup_key": "45fdf1e3823a90a2",
+    "source_id": "gov-ncss",
+    "company_name": "陕西美邦药业集团股份有限公司",
+    "title": "海外营销管培生（植保、农药、农学相关专业，英语流利）",
+    "location": "全国",
+    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=9eMc4MNrzF4RFQ4a3HDUey",
+    "first_seen": "2026-11-28T04:43:45.549382+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 24
+  },
+  {
+    "dedup_key": "793c2a32dd489d8d",
+    "source_id": "edu-hnu",
+    "company_name": "海南省",
+    "title": "海南省2027年度选调应届优秀大学毕业生公告",
+    "location": "湖南大学",
+    "official_url": "https://scc.hnu.edu.cn/detail/news?id=1860020&type_id=4124",
+    "first_seen": "2026-11-17T05:03:50.638653+00:00",
+    "last_seen": "2026-11-28T04:43:45.549382+00:00",
+    "archived_at": "2026-11-29T03:44:12.439848+00:00",
+    "match_score": 21
+  },
+  {
     "dedup_key": "656b48c69ee0512b",
     "source_id": "gov-mohrss",
     "company_name": "景旺电子科技(珠海)有限公司",
@@ -238,18 +382,6 @@
     "last_seen": "2026-11-26T05:01:04.324222+00:00",
     "archived_at": "2026-11-27T05:01:22.506184+00:00",
     "match_score": 65
-  },
-  {
-    "dedup_key": "7322696b947d09d2",
-    "source_id": "gov-mohrss",
-    "company_name": "上海迅赞供应链科技有限公司",
-    "title": "供应链管培生",
-    "location": "云南省嘉定区",
-    "official_url": "https://ynsjyj.cn/#/indexZp/positionInfo?acb210=347054078182310924&aab001=347047854433615872",
-    "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-11-26T05:01:04.324222+00:00",
-    "archived_at": "2026-11-27T05:01:22.506184+00:00",
-    "match_score": 77
   },
   {
     "dedup_key": "1a3dc58a8481143c",
@@ -1306,18 +1438,6 @@
     "last_seen": "2026-11-22T03:09:05.333174+00:00",
     "archived_at": "2026-11-23T03:42:59.849097+00:00",
     "match_score": 79
-  },
-  {
-    "dedup_key": "f959843928a1d981",
-    "source_id": "gov-mohrss",
-    "company_name": "华菱安赛乐米塔尔汽车板有限公司",
-    "title": "机械工程师（储备）",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=34057676",
-    "first_seen": "2026-11-22T03:09:05.333174+00:00",
-    "last_seen": "2026-11-22T03:09:05.333174+00:00",
-    "archived_at": "2026-11-23T03:42:59.849097+00:00",
-    "match_score": 21
   },
   {
     "dedup_key": "d6ed3a94f620322c",
@@ -3118,18 +3238,6 @@
     "last_seen": "2026-11-11T02:45:52.517861+00:00",
     "archived_at": "2026-11-12T03:48:19.086654+00:00",
     "match_score": 31
-  },
-  {
-    "dedup_key": "e798cc291380ab0c",
-    "source_id": "edu-sysu",
-    "company_name": "2027届教师招聘公告合集（持续更新）",
-    "title": "2027届教师招聘公告合集（持续更新）",
-    "location": "中山大学·南校园",
-    "official_url": "https://career.sysu.edu.cn/campus/view/id/997451",
-    "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-11-11T02:45:52.517861+00:00",
-    "archived_at": "2026-11-12T03:48:19.086654+00:00",
-    "match_score": 29
   },
   {
     "dedup_key": "d9a877aa079c6dbb",
@@ -119890,113 +119998,5 @@
     "last_seen": "2026-09-08T00:54:44.624250+00:00",
     "archived_at": "2026-09-09T01:03:22.991738+00:00",
     "match_score": 65
-  },
-  {
-    "dedup_key": "b2745ef5125c4701",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "复合材料设计研发岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875561367535805",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "626f355621321cee",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "结构仿真分析岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875562927816893",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "62270a3827306e97",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "复合材料成型工艺岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875562642604221",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "5778fbbe369c5280",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "金属材料工艺岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875561870852285",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "65ca518fabc0cad0",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "焊接技术工艺岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875561635971261",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "e7b80582bab0c9cb",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "先进复合材料研发岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875561082323133",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 60
-  },
-  {
-    "dedup_key": "0906b2713969d333",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古航天红岗机械有限公司",
-    "title": "机械制造工艺岗",
-    "location": "呼和浩特-赛罕区",
-    "official_url": "https://www.iguopin.com/job/detail?id=215875562156064957",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "531339b4dedab7ce",
-    "source_id": "cn-meituan-campus",
-    "company_name": "美团",
-    "title": "Picker分拣端产品经理（非餐品类）",
-    "location": "北京市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4701923674",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 206
-  },
-  {
-    "dedup_key": "8d67b6d82d99dae4",
-    "source_id": "cn-meituan-campus",
-    "company_name": "美团",
-    "title": "闪购服务流程设计-项目实习生",
-    "location": "北京市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4705246640",
-    "first_seen": "2026-08-30T01:04:40.794790+00:00",
-    "last_seen": "2026-09-08T00:54:44.624250+00:00",
-    "archived_at": "2026-09-09T01:03:22.991738+00:00",
-    "match_score": 145
   }
 ]
