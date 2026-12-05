@@ -37,7 +37,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-21T23:24:26.797449+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "meituan",
@@ -88,7 +88,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -139,7 +139,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -189,7 +189,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -238,7 +238,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -289,7 +289,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -340,7 +340,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T04:10:12.386472+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -388,7 +388,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -436,7 +436,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-18T04:17:40.579163+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -485,7 +485,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-09T02:38:46.140768+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -531,7 +531,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -577,7 +577,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -623,7 +623,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-19T01:15:00.536973+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -669,7 +669,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-08T23:27:55.103095+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -714,7 +714,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-09T23:27:15.843984+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -761,7 +761,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -806,7 +806,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-27T02:04:15.292346+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -853,7 +853,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-09T23:27:15.843984+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -899,7 +899,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-23T01:29:50.631535+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -945,7 +945,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-12T03:48:19.086654+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -991,7 +991,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-02T02:29:03.649937+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1037,7 +1037,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1049,55 +1049,6 @@
     "verification_status": "verified",
     "verification_reason": "官方/可信平台明确 2027 正式校招",
     "role_family": "其他",
-    "entry_type": "岗位"
-  },
-  {
-    "job_id": "cn-bytedance:1a8d8a5ef4220ae7",
-    "dedup_key": "1a8d8a5ef4220ae7",
-    "source_id": "cn-bytedance",
-    "company_name": "字节跳动",
-    "title": "招聘专家-中国广告产品（北京）",
-    "source_type": "official",
-    "location": "北京",
-    "org_type": "internet",
-    "industry": "传媒/文娱/广告",
-    "job_type": "campus",
-    "publish_time": "2026-03-13",
-    "deadline": "",
-    "official_url": "https://jobs.bytedance.com/experienced/position/7616688948605520133/detail",
-    "backup_url": "",
-    "salary": "",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "1、负责端到端招聘全流程管理，深刻理解业务与人才画像，把握招聘需求，为快速发展的业务搭建优秀的人才梯队；\n2、优化招聘流程，包括但不限于发布招聘信息、简历筛选、安排面试、Offer沟通、招聘数据分析等，有效提升招聘投入产出比；\n3、招聘渠道开拓与维护，综合利用各种招聘渠道快速满足公司人才需求；\n4、负责招聘相关项目，如校园招聘、人才Mapping、高端人才招聘等；\n5、参与其它招聘项目，以数据驱动招聘策略。",
-    "tags": [
-      "行业:传媒/文娱/广告",
-      "待核实",
-      "运营/项目",
-      "其他重点城市",
-      "项目",
-      "数据",
-      "流程",
-      "非2027正式秋招",
-      "缺截止"
-    ],
-    "match_score": 85,
-    "source_confidence": 100,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-11-13T03:24:35.502123+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "id": "7616688948605520133"
-    },
-    "recruitment_type": "待核实线索",
-    "education": "",
-    "major": "",
-    "verification_status": "lead",
-    "verification_reason": "有校招信号但无法确认 2027 届",
-    "role_family": "运营/项目",
     "entry_type": "岗位"
   },
   {
@@ -1131,7 +1082,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-19T01:15:00.536973+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1176,7 +1127,7 @@
     "status": "new",
     "seen_count": 2,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1221,7 +1172,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1266,7 +1217,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-08T23:27:55.103095+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1311,7 +1262,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-30T23:25:10.644139+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1356,7 +1307,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-28T04:43:45.549382+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1401,7 +1352,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-28T04:43:45.549382+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1446,7 +1397,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-31T02:20:11.272200+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1491,7 +1442,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-30T02:35:17.136927+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1536,7 +1487,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1581,7 +1532,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1626,7 +1577,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1671,7 +1622,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1716,7 +1667,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-09T23:27:15.843984+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1761,7 +1712,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-24T23:23:59.038373+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1806,7 +1757,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-24T23:23:59.038373+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1851,7 +1802,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-21T23:24:26.797449+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -1895,7 +1846,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-14T03:13:06.520472+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -1939,7 +1890,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-14T23:20:21.967223+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -1988,7 +1939,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2039,7 +1990,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2090,7 +2041,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2141,7 +2092,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2187,7 +2138,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2195,6 +2146,54 @@
       "recruitment_type": "校园招聘",
       "nature": "校招",
       "category": "会展会务专员/助理",
+      "needs_ai": false
+    },
+    "recruitment_type": "2027届正式校园招聘",
+    "education": "",
+    "major": "",
+    "verification_status": "verified",
+    "verification_reason": "官方/可信平台明确 2027 正式校招",
+    "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
+    "job_id": "cn-iguopin:2dd88306a24ce946",
+    "dedup_key": "2dd88306a24ce946",
+    "source_id": "cn-iguopin",
+    "company_name": "中青博联整合营销顾问股份有限公司",
+    "title": "策划助理-2027届",
+    "source_type": "aggregator",
+    "location": "成都市-高新区",
+    "org_type": "aggregator",
+    "industry": "传媒/文娱/广告",
+    "job_type": "campus",
+    "publish_time": "2026-09-07",
+    "deadline": "2026-12-05",
+    "official_url": "https://www.iguopin.com/job/detail?id=217192512559776735",
+    "backup_url": "",
+    "salary": "5000-7000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "校园招聘 · 校招 · 活动策划 · 本科 · 应届生 · 5000-7000元/月",
+    "tags": [
+      "行业:传媒/文娱/广告",
+      "2027正式秋招",
+      "成都"
+    ],
+    "match_score": 77,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "iguopin",
+      "salary": "5000-7000元/月",
+      "recruitment_type": "校园招聘",
+      "nature": "校招",
+      "category": "活动策划",
       "needs_ai": false
     },
     "recruitment_type": "2027届正式校园招聘",
@@ -2239,7 +2238,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-24T23:21:08.628191+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2289,7 +2288,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2339,7 +2338,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2389,7 +2388,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2439,7 +2438,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2489,7 +2488,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T23:59:21.655922+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2539,7 +2538,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2589,7 +2588,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2639,7 +2638,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2689,7 +2688,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2739,7 +2738,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-21T23:24:26.797449+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2789,7 +2788,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2839,7 +2838,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-30T02:35:17.136927+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -2887,7 +2886,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-13T23:37:21.172202+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -2933,7 +2932,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-09T02:38:46.140768+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -2979,7 +2978,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-13T23:37:21.172202+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -3025,7 +3024,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-16T23:24:29.076302+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -3071,7 +3070,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -3117,7 +3116,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-21T03:57:50.790878+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -3165,7 +3164,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3215,7 +3214,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3265,7 +3264,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3279,6 +3278,56 @@
     "verification_status": "lead",
     "verification_reason": "有校招信号但无法确认 2027 届",
     "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
+    "job_id": "gov-mohrss:f73ed2bba5c5e598",
+    "dedup_key": "f73ed2bba5c5e598",
+    "source_id": "gov-mohrss",
+    "company_name": "蓝思科技(湘潭)有限公司",
+    "title": "综合管理类专员",
+    "source_type": "public_notice",
+    "location": "湖南省",
+    "org_type": "public_institution",
+    "industry": "其他",
+    "job_type": "campus",
+    "publish_time": "2026-09-24",
+    "deadline": "2026-12-23",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331810",
+    "backup_url": "",
+    "salary": "8000-10000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "党的机关、国家机关、群众团体和社会组织、企事业单位负责人 · 从事公司周边职能类工作，如人资/采购/经管/安环/海外管培生等 · 8000-10000元/月 · 招9人",
+    "tags": [
+      "行业:其他",
+      "待核实",
+      "供应链/计划/交付",
+      "其他重点城市",
+      "管培",
+      "非2027正式秋招"
+    ],
+    "match_score": 72,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "mohrss",
+      "province": "湖南省",
+      "area_code": "430000",
+      "salary": "8000-10000元/月",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "有校招信号但无法确认 2027 届",
+    "role_family": "供应链/计划/交付",
     "entry_type": "岗位"
   },
   {
@@ -3315,7 +3364,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-10T23:33:40.237664+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3365,7 +3414,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-10T23:33:40.237664+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3415,7 +3464,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3465,7 +3514,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3515,7 +3564,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3565,7 +3614,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3615,7 +3664,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3665,7 +3714,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3715,7 +3764,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3764,7 +3813,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3813,7 +3862,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3862,7 +3911,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3911,7 +3960,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -3960,7 +4009,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4009,7 +4058,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4058,7 +4107,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-19T23:20:57.434913+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4107,7 +4156,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4156,7 +4205,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4205,7 +4254,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4254,7 +4303,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4303,7 +4352,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4352,7 +4401,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4401,7 +4450,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4450,7 +4499,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4499,7 +4548,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4548,7 +4597,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4597,7 +4646,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4646,7 +4695,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4695,7 +4744,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-15T01:10:21.474384+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4744,7 +4793,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4793,7 +4842,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4842,7 +4891,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4891,7 +4940,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4940,7 +4989,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -4989,7 +5038,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5038,7 +5087,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5087,7 +5136,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5136,7 +5185,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5185,7 +5234,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5234,7 +5283,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5283,7 +5332,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5332,7 +5381,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5381,7 +5430,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-11T02:45:52.517861+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5430,7 +5479,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5479,7 +5528,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5528,7 +5577,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5577,7 +5626,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5626,7 +5675,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5675,7 +5724,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5724,7 +5773,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5773,7 +5822,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5822,7 +5871,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5871,7 +5920,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-12T23:39:40.590487+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5920,7 +5969,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -5969,7 +6018,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6018,7 +6067,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6067,7 +6116,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6116,7 +6165,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6165,7 +6214,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6214,7 +6263,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6263,7 +6312,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6312,7 +6361,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6361,7 +6410,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6410,7 +6459,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6459,7 +6508,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6508,7 +6557,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6557,7 +6606,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6606,7 +6655,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-12T23:39:40.590487+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6655,7 +6704,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6704,7 +6753,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6753,7 +6802,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T23:59:21.655922+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6802,7 +6851,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6851,7 +6900,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T23:59:21.655922+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6900,7 +6949,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T23:59:21.655922+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6949,7 +6998,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-13T23:37:21.172202+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -6998,7 +7047,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-12T23:39:40.590487+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7047,7 +7096,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-12T23:39:40.590487+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7096,7 +7145,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7145,7 +7194,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7194,7 +7243,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-24T23:21:08.628191+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7243,7 +7292,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-24T23:21:08.628191+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7292,7 +7341,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-24T23:21:08.628191+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7341,7 +7390,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-24T23:21:08.628191+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7390,7 +7439,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-27T04:15:59.482568+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7439,7 +7488,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-27T04:15:59.482568+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7488,7 +7537,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-27T04:15:59.482568+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7537,7 +7586,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7586,7 +7635,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7635,7 +7684,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7684,7 +7733,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7733,7 +7782,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7782,7 +7831,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T01:39:52.861353+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7831,7 +7880,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7880,7 +7929,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7929,7 +7978,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -7978,7 +8027,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8027,7 +8076,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8076,7 +8125,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-13T23:37:21.172202+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8125,7 +8174,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-15T01:10:21.474384+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8174,7 +8223,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8223,7 +8272,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8272,7 +8321,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-28T02:13:53.635476+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8324,7 +8373,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -8373,7 +8422,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -8418,7 +8467,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-05T00:37:32.592380+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -8463,7 +8512,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-05T00:37:32.592380+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -8508,7 +8557,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -8523,6 +8572,53 @@
     "verification_reason": "官方/可信平台明确 2027 正式校招",
     "role_family": "其他",
     "entry_type": "招聘公告/活动"
+  },
+  {
+    "job_id": "edu-sysu:e972d079086eaa0c",
+    "dedup_key": "e972d079086eaa0c",
+    "source_id": "edu-sysu",
+    "company_name": "中核霞浦核电有限公司2027年校园招聘",
+    "title": "中核霞浦核电有限公司2027年校园招聘",
+    "source_type": "public_notice",
+    "location": "中山大学·南校园",
+    "org_type": "research",
+    "industry": "能源/电力/石化",
+    "job_type": "campus",
+    "publish_time": "2026-12-04",
+    "deadline": "",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/998014",
+    "backup_url": "",
+    "salary": "",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "中核霞浦核电有限公司2027年校园招聘",
+    "tags": [
+      "行业:能源/电力/石化",
+      "2027正式秋招",
+      "中山",
+      "缺截止"
+    ],
+    "match_score": 69,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "xjc",
+      "school": "中山大学",
+      "kind": "campus",
+      "needs_ai": true
+    },
+    "recruitment_type": "2027届正式校园招聘",
+    "education": "",
+    "major": "",
+    "verification_status": "verified",
+    "verification_reason": "官方/可信平台明确 2027 正式校招",
+    "role_family": "其他",
+    "entry_type": "岗位"
   },
   {
     "job_id": "edu-sysu:d54a9fcad7f0bf54",
@@ -8555,7 +8651,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -8569,102 +8665,6 @@
     "verification_status": "verified",
     "verification_reason": "官方/可信平台明确 2027 正式校招",
     "role_family": "其他",
-    "entry_type": "岗位"
-  },
-  {
-    "job_id": "edu-sysu:829bbb505ec65f09",
-    "dedup_key": "829bbb505ec65f09",
-    "source_id": "edu-sysu",
-    "company_name": "杭州地铁科技有限公司2027届校园招聘公告",
-    "title": "杭州地铁科技有限公司2027届校园招聘公告",
-    "source_type": "public_notice",
-    "location": "中山大学·南校园",
-    "org_type": "research",
-    "industry": "其他",
-    "job_type": "campus",
-    "publish_time": "2026-12-04",
-    "deadline": "",
-    "official_url": "https://career.sysu.edu.cn/campus/view/id/998008",
-    "backup_url": "",
-    "salary": "",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "杭州地铁科技有限公司2027届校园招聘公告",
-    "tags": [
-      "行业:其他",
-      "2027正式秋招",
-      "中山",
-      "缺截止"
-    ],
-    "match_score": 69,
-    "source_confidence": 70,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "xjc",
-      "school": "中山大学",
-      "kind": "campus",
-      "needs_ai": true
-    },
-    "recruitment_type": "2027届正式校园招聘",
-    "education": "",
-    "major": "",
-    "verification_status": "verified",
-    "verification_reason": "官方/可信平台明确 2027 正式校招",
-    "role_family": "其他",
-    "entry_type": "招聘公告/活动"
-  },
-  {
-    "job_id": "gov-mohrss:616378da22a00522",
-    "dedup_key": "616378da22a00522",
-    "source_id": "gov-mohrss",
-    "company_name": "湖南国际贸易集团有限公司",
-    "title": "物流管理",
-    "source_type": "public_notice",
-    "location": "湖南省",
-    "org_type": "public_institution",
-    "industry": "物流/交通",
-    "job_type": "campus",
-    "publish_time": "2026-09-24",
-    "deadline": "2026-12-23",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37335088",
-    "backup_url": "",
-    "salary": "8000-11000元/月",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "党的机关、国家机关、群众团体和社会组织、企事业单位负责人 · 1.专业要求：物流管理、海洋工程等相关专业2、国家统招2027年全日制公办大学本科及以上应届毕业，取得上述招聘相关专业的毕业证及学位证。通过国家大学英语六级考试，雅思6.5分或托福90分以上优先。 · 8000-11000元/月 · 招9人",
-    "tags": [
-      "行业:物流/交通",
-      "待核实",
-      "供应链/计划/交付",
-      "其他重点城市",
-      "非2027正式秋招"
-    ],
-    "match_score": 69,
-    "source_confidence": 70,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "mohrss",
-      "province": "湖南省",
-      "area_code": "430000",
-      "salary": "8000-11000元/月",
-      "needs_ai": false
-    },
-    "recruitment_type": "待核实线索",
-    "education": "",
-    "major": "",
-    "verification_status": "lead",
-    "verification_reason": "有校招信号但无法确认 2027 届",
-    "role_family": "供应链/计划/交付",
     "entry_type": "岗位"
   },
   {
@@ -8700,7 +8700,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8749,7 +8749,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-10T23:33:40.237664+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8798,7 +8798,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8847,7 +8847,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8896,7 +8896,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8945,7 +8945,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -8994,7 +8994,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9043,7 +9043,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-13T23:53:55.558673+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9092,7 +9092,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9141,7 +9141,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9190,7 +9190,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9239,7 +9239,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T01:33:54.652595+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9288,7 +9288,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9337,7 +9337,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9386,7 +9386,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9435,7 +9435,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9484,7 +9484,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-10T23:33:40.237664+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9533,7 +9533,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9584,7 +9584,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -9681,7 +9681,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9729,7 +9729,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9777,7 +9777,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9825,7 +9825,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9873,7 +9873,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9921,7 +9921,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -9969,7 +9969,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10017,7 +10017,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10065,7 +10065,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10113,7 +10113,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10161,7 +10161,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-21T23:55:39.381371+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10209,7 +10209,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10257,7 +10257,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10305,7 +10305,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10353,7 +10353,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10401,7 +10401,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10449,7 +10449,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10497,7 +10497,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10545,7 +10545,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10593,7 +10593,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10641,7 +10641,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10689,7 +10689,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10737,7 +10737,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10785,7 +10785,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10833,7 +10833,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10881,7 +10881,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10929,7 +10929,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -10977,7 +10977,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11025,7 +11025,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11073,7 +11073,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11121,7 +11121,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11169,7 +11169,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-10T23:33:40.237664+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11217,7 +11217,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11265,7 +11265,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-19T23:20:57.434913+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11313,7 +11313,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11361,7 +11361,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11409,7 +11409,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -11437,7 +11437,7 @@
     "industry": "半导体/电子",
     "job_type": "campus",
     "publish_time": "2026-08-25",
-    "deadline": "2026-12-11",
+    "deadline": "2026-12-12",
     "official_url": "https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/posDetail.html?postId=6a8d54134315481304d4226e",
     "backup_url": "",
     "salary": "",
@@ -11455,7 +11455,7 @@
     "status": "new",
     "seen_count": 2,
     "first_seen": "2026-08-25T23:23:49.034239+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11467,6 +11467,57 @@
     "verification_status": "verified",
     "verification_reason": "官方/可信平台明确 2027 正式校招",
     "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
+    "job_id": "gov-mohrss:19e55999d83c54eb",
+    "dedup_key": "19e55999d83c54eb",
+    "source_id": "gov-mohrss",
+    "company_name": "威胜集团有限公司",
+    "title": "HRBP",
+    "source_type": "public_notice",
+    "location": "湖南省",
+    "org_type": "public_institution",
+    "industry": "其他",
+    "job_type": "campus",
+    "publish_time": "2026-09-24",
+    "deadline": "2026-12-23",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331227",
+    "backup_url": "",
+    "salary": "8000-10000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "办事人员和有关人员 · 岗位职责1.负责海外基地人力资源全盘相关工作，落地总部人力制度；2.开展人才招聘，保障人员及时到岗，优化人员配置；3.组织落实人员培养与人才发展相关工作；4.协助推进绩效管理实施；5.开展员工关系管理，做好团队氛围建设；6.学习运用属地劳动法规，规避用工风险；7.参与国际人力资源相关业务处理，有相关实习经验优先。任职要求1.本科及以上学历，人力资源、法律、心理学、工商管理等相关专业，应届毕业生可培养；2.英语CET？6及以上，听说读写能力良好，可胜任海外英文办公及涉外沟通，口语流利优先；3.掌握人力资源各模块基础理论，了解基础劳动法规；有人力相关实习、社团学生工作经历优先，公司提供系统培养；4.沟通协调能力强，擅长跨部门协作，工作严谨负责，具备服务意识与团队精神；5.学习适应及抗压能力强，可适配海外跨文化环境；熟练使用Office办公软件，具备基础数据处理与文档撰写能力；6.接受海外派驻，愿意深耕海外人力资源方向。 · 8000-10000元/月 · 招9人",
+    "tags": [
+      "行业:其他",
+      "待核实",
+      "综合职能/人力行政",
+      "其他重点城市",
+      "数据",
+      "协调",
+      "非2027正式秋招"
+    ],
+    "match_score": 65,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "mohrss",
+      "province": "湖南省",
+      "area_code": "430000",
+      "salary": "8000-10000元/月",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "有校招信号但无法确认 2027 届",
+    "role_family": "综合职能/人力行政",
     "entry_type": "岗位"
   },
   {
@@ -11499,7 +11550,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11543,7 +11594,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11587,7 +11638,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11631,7 +11682,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11675,7 +11726,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11719,7 +11770,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11763,7 +11814,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11807,7 +11858,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11851,7 +11902,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11895,7 +11946,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11939,7 +11990,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -11983,7 +12034,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12027,7 +12078,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12071,7 +12122,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12115,7 +12166,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12159,7 +12210,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12203,7 +12254,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12247,7 +12298,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12291,7 +12342,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-14T03:13:06.520472+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12335,7 +12386,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12379,7 +12430,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-21T03:57:50.790878+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12423,7 +12474,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12467,7 +12518,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12511,7 +12562,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12555,7 +12606,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12599,7 +12650,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12643,7 +12694,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12687,7 +12738,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12731,7 +12782,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12775,7 +12826,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12819,7 +12870,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-13T23:39:24.142645+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "beisen",
@@ -12865,7 +12916,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -12914,7 +12965,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-29T02:25:53.785105+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "workday",
@@ -13107,7 +13158,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-01T00:01:56.964972+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -13157,7 +13208,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -13207,7 +13258,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -13484,7 +13535,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -13531,7 +13582,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-30T04:13:38.933778+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -13578,12 +13629,59 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
       "school": "湖南大学",
       "kind": "career",
+      "needs_ai": true
+    },
+    "recruitment_type": "2027届正式校园招聘",
+    "education": "",
+    "major": "",
+    "verification_status": "verified",
+    "verification_reason": "官方/可信平台明确 2027 正式校招",
+    "role_family": "其他",
+    "entry_type": "招聘公告/活动"
+  },
+  {
+    "job_id": "edu-xidian:aa97f9e6dc1856e6",
+    "dedup_key": "aa97f9e6dc1856e6",
+    "source_id": "edu-xidian",
+    "company_name": "中核霞浦核电有限公司2027年校园招聘公告",
+    "title": "中核霞浦核电有限公司2027年校园招聘公告 进行中 单位：中核霞浦核电有限公司 时间：2026-12-04",
+    "source_type": "public_notice",
+    "location": "job.xidian.edu.cn",
+    "org_type": "research",
+    "industry": "能源/电力/石化",
+    "job_type": "campus",
+    "publish_time": "2026-12-04",
+    "deadline": "",
+    "official_url": "https://job.xidian.edu.cn/campus/view/id/758753",
+    "backup_url": "",
+    "salary": "",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "中核霞浦核电有限公司2027年校园招聘公告 进行中 单位：中核霞浦核电有限公司 时间：2026-12-04",
+    "tags": [
+      "行业:能源/电力/石化",
+      "2027正式秋招",
+      "其他重点城市",
+      "缺截止"
+    ],
+    "match_score": 61,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "xjc",
+      "school": "job.xidian.edu.cn",
+      "kind": "campus",
       "needs_ai": true
     },
     "recruitment_type": "2027届正式校园招聘",
@@ -13625,7 +13723,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13671,7 +13769,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13717,7 +13815,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13763,7 +13861,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13809,7 +13907,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-18T04:17:40.579163+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13855,7 +13953,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-06T03:25:44.197905+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13901,7 +13999,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13947,7 +14045,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -13993,7 +14091,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-09T23:27:15.843984+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -14038,7 +14136,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -14089,7 +14187,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14138,7 +14236,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-01T00:01:56.964972+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14187,7 +14285,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-01T00:01:56.964972+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14236,7 +14334,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-01T00:01:56.964972+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14285,7 +14383,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14334,7 +14432,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14383,7 +14481,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14432,7 +14530,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-05T00:01:13.331431+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14481,7 +14579,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -14529,7 +14627,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -14579,7 +14677,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -14629,7 +14727,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -14679,7 +14777,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-12T03:48:19.086654+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -14730,7 +14828,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T05:14:48.317397+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -14776,7 +14874,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-28T23:25:29.135854+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -14822,7 +14920,7 @@
     "status": "new",
     "seen_count": 2,
     "first_seen": "2026-09-11T00:49:59.284522+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -14869,7 +14967,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-05T03:29:00.654106+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -14915,7 +15013,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-23T23:21:30.660081+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "gov_notice",
@@ -14960,7 +15058,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-09T02:38:46.140768+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -15009,7 +15107,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-09T02:38:46.140768+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -15061,7 +15159,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15111,7 +15209,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15161,7 +15259,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15211,7 +15309,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15261,7 +15359,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15311,7 +15409,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-04T00:47:44.482352+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15358,7 +15456,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -15410,7 +15508,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-11T23:38:53.375896+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15460,7 +15558,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15510,7 +15608,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15557,7 +15655,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -15572,6 +15670,55 @@
     "verification_reason": "明确 2027，但正式秋招性质待核实",
     "role_family": "其他",
     "entry_type": "招聘公告/活动"
+  },
+  {
+    "job_id": "gov-mohrss:f81fe7332539fd7d",
+    "dedup_key": "f81fe7332539fd7d",
+    "source_id": "gov-mohrss",
+    "company_name": "湖南省国创电力有限公司",
+    "title": "销售、国际销售、国际跟单",
+    "source_type": "public_notice",
+    "location": "湖南省",
+    "org_type": "public_institution",
+    "industry": "能源/电力/石化",
+    "job_type": "campus",
+    "publish_time": "2026-09-24",
+    "deadline": "2026-12-23",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331579",
+    "backup_url": "",
+    "salary": "9000-15000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "专业技术人员 · 1、海内外高校2027届本硕应届毕业生，国际销售专业要求：英语、西班牙语、葡萄牙语、阿拉伯语、韩语、塞尔维亚语等2、负责国际市场客户开拓以及维护。3、负责款项清收，以及项目结算等工作。4、负责市场信息反馈搜集，负责客户洽谈，获取同行或者配件行业讯息，反馈刀公司。5、负责处理与客户衔接的交货，技术工艺澄清等具体事宜，了解客户产品技术特性，熟知客情关系。6、扩大已合作产品力度，和未合作产品范围。 · 9000-15000元/月 · 招9人",
+    "tags": [
+      "行业:能源/电力/石化",
+      "待核实",
+      "其他重点城市",
+      "项目",
+      "市场"
+    ],
+    "match_score": 31,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "mohrss",
+      "province": "湖南省",
+      "area_code": "430000",
+      "salary": "9000-15000元/月",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "明确 2027，但正式秋招性质待核实",
+    "role_family": "其他",
+    "entry_type": "岗位"
   },
   {
     "job_id": "cn-tencent-campus:421428d9e86d8f84",
@@ -15606,7 +15753,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-23T23:59:35.936845+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15655,7 +15802,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15704,7 +15851,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15753,7 +15900,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15802,7 +15949,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15851,7 +15998,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15900,7 +16047,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15949,7 +16096,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -15998,7 +16145,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16047,7 +16194,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16096,7 +16243,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16145,7 +16292,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16194,7 +16341,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16243,7 +16390,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16292,7 +16439,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16341,7 +16488,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16390,7 +16537,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16439,7 +16586,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16488,7 +16635,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16537,7 +16684,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16586,7 +16733,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16635,7 +16782,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16684,7 +16831,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16733,7 +16880,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16782,7 +16929,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16831,7 +16978,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16880,7 +17027,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-14T23:52:52.096160+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16929,7 +17076,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -16978,7 +17125,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17027,7 +17174,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17076,7 +17223,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-15T23:57:31.560749+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17125,7 +17272,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17174,7 +17321,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17223,7 +17370,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17272,7 +17419,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17321,7 +17468,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17370,7 +17517,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17419,7 +17566,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17468,7 +17615,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17517,7 +17664,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17566,7 +17713,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17615,7 +17762,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17664,7 +17811,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17713,7 +17860,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17762,7 +17909,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17811,7 +17958,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17860,7 +18007,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-25T00:02:45.066798+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17909,7 +18056,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -17958,7 +18105,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18007,7 +18154,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18056,7 +18203,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18105,7 +18252,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-28T23:57:21.812623+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18154,7 +18301,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-31T00:00:38.270830+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18203,7 +18350,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-07-31T00:00:38.270830+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18252,7 +18399,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-01T00:01:56.964972+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18301,7 +18448,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18350,7 +18497,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-08-17T23:21:29.725051+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18399,7 +18546,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18448,7 +18595,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18497,7 +18644,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -18545,7 +18692,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -18593,7 +18740,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -18640,7 +18787,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -18688,7 +18835,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -18735,7 +18882,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -18785,7 +18932,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -18797,56 +18944,6 @@
     },
     "recruitment_type": "待核实线索",
     "education": "本科及以上",
-    "major": "",
-    "verification_status": "lead",
-    "verification_reason": "有校招信号但无法确认 2027 届",
-    "role_family": "其他",
-    "entry_type": "岗位"
-  },
-  {
-    "job_id": "gov-mohrss:4910a539922b8b7a",
-    "dedup_key": "4910a539922b8b7a",
-    "source_id": "gov-mohrss",
-    "company_name": "衡阳泰豪通信车辆有限公司",
-    "title": "管培生",
-    "source_type": "public_notice",
-    "location": "湖南省",
-    "org_type": "public_institution",
-    "industry": "通信",
-    "job_type": "campus",
-    "publish_time": "2026-09-24",
-    "deadline": "2026-12-23",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=34057057",
-    "backup_url": "",
-    "salary": "8000-16000元/月",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "党的机关、国家机关、群众团体和社会组织、企事业单位负责人 · 1、适应力强，善于观察总结，能独立思考并快速学习新技术。2、接受一线轮岗及基层锻炼，适应车间环境与加班节奏，愿意从基层做起。3、沟通协调与团队协作能力良好，具备一定管理潜力。4、责任心强，踏实认真，逻辑清晰，善于分析解决问题，抗压能力良好。 · 8000-16000元/月 · 招9人",
-    "tags": [
-      "行业:通信",
-      "待核实",
-      "其他重点城市",
-      "协调",
-      "管培",
-      "非2027正式秋招"
-    ],
-    "match_score": 29,
-    "source_confidence": 70,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "mohrss",
-      "province": "湖南省",
-      "area_code": "430000",
-      "salary": "8000-16000元/月",
-      "needs_ai": false
-    },
-    "recruitment_type": "待核实线索",
-    "education": "",
     "major": "",
     "verification_status": "lead",
     "verification_reason": "有校招信号但无法确认 2027 届",
@@ -18886,64 +18983,13 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
       "province": "湖南省",
       "area_code": "430000",
       "salary": "3500-5000元/月",
-      "needs_ai": false
-    },
-    "recruitment_type": "待核实线索",
-    "education": "",
-    "major": "",
-    "verification_status": "lead",
-    "verification_reason": "有校招信号但无法确认 2027 届",
-    "role_family": "其他",
-    "entry_type": "岗位"
-  },
-  {
-    "job_id": "cn-iguopin:498f56748b4a04f0",
-    "dedup_key": "498f56748b4a04f0",
-    "source_id": "cn-iguopin",
-    "company_name": "联通数据智能有限公司",
-    "title": "数智项目交付岗（科创方向）(J10902)",
-    "source_type": "aggregator",
-    "location": "杭州-萧山区",
-    "org_type": "aggregator",
-    "industry": "其他",
-    "job_type": "campus",
-    "publish_time": "2026-09-07",
-    "deadline": "2026-12-05",
-    "official_url": "https://www.iguopin.com/job/detail?id=217153403275445211",
-    "backup_url": "",
-    "salary": "",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "校园招聘 · 校招 · 其他职位 · 硕士 · 应届生",
-    "tags": [
-      "行业:其他",
-      "待核实",
-      "其他重点城市",
-      "项目",
-      "交付",
-      "非2027正式秋招"
-    ],
-    "match_score": 29,
-    "source_confidence": 50,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "iguopin",
-      "salary": "",
-      "recruitment_type": "校园招聘",
-      "nature": "校招",
-      "category": "其他职位",
       "needs_ai": false
     },
     "recruitment_type": "待核实线索",
@@ -19034,7 +19080,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -19082,7 +19128,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-27T05:01:22.506184+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -19130,7 +19176,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -19180,7 +19226,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -19230,7 +19276,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -19379,7 +19425,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-06-22T11:22:58.375723+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -19427,7 +19473,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-06T03:25:44.197905+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "tencent_campus",
@@ -19492,6 +19538,57 @@
     "entry_type": "招聘公告/活动"
   },
   {
+    "job_id": "gov-ncss:94bc896bb88c8bf2",
+    "dedup_key": "94bc896bb88c8bf2",
+    "source_id": "gov-ncss",
+    "company_name": "杭州大盘手俱乐部管理有限公司",
+    "title": "金融管培生",
+    "source_type": "public_notice",
+    "location": "浙江",
+    "org_type": "public_institution",
+    "industry": "金融",
+    "job_type": "campus",
+    "publish_time": "2026-12-03",
+    "deadline": "",
+    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=GwCwwKA8pA2QbYEEoU86Ey",
+    "backup_url": "",
+    "salary": "4.0-8.0K/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "专科及以上 · 金融学 经济学 企业管理 工商管理 会计学 计算机 电子信息管理 统计学 电子商务 · 民营企业 · 1-49人 · 4.0-8.0K/月 · 招10人",
+    "tags": [
+      "行业:金融",
+      "待核实",
+      "其他重点城市",
+      "管培",
+      "非2027正式秋招",
+      "缺截止"
+    ],
+    "match_score": 24,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "ncss",
+      "property": "民营企业",
+      "source": null,
+      "salary": "4.0-8.0K/月",
+      "degree": "专科及以上",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "专科及以上",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "有校招信号但无法确认 2027 届",
+    "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
     "job_id": "gov-ncss:8e676de31c374970",
     "dedup_key": "8e676de31c374970",
     "source_id": "gov-ncss",
@@ -19524,7 +19621,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -19575,7 +19672,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "ncss",
@@ -19587,57 +19684,6 @@
     },
     "recruitment_type": "待核实线索",
     "education": "本科及以上",
-    "major": "",
-    "verification_status": "lead",
-    "verification_reason": "有校招信号但无法确认 2027 届",
-    "role_family": "其他",
-    "entry_type": "岗位"
-  },
-  {
-    "job_id": "gov-ncss:94bc896bb88c8bf2",
-    "dedup_key": "94bc896bb88c8bf2",
-    "source_id": "gov-ncss",
-    "company_name": "杭州大盘手俱乐部管理有限公司",
-    "title": "金融管培生",
-    "source_type": "public_notice",
-    "location": "浙江",
-    "org_type": "public_institution",
-    "industry": "金融",
-    "job_type": "campus",
-    "publish_time": "2026-12-03",
-    "deadline": "",
-    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=GwCwwKA8pA2QbYEEoU86Ey",
-    "backup_url": "",
-    "salary": "4.0-8.0K/月",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "专科及以上 · 金融学 经济学 企业管理 工商管理 会计学 计算机 电子信息管理 统计学 电子商务 · 民营企业 · 1-49人 · 4.0-8.0K/月 · 招10人",
-    "tags": [
-      "行业:金融",
-      "待核实",
-      "其他重点城市",
-      "管培",
-      "非2027正式秋招",
-      "缺截止"
-    ],
-    "match_score": 24,
-    "source_confidence": 70,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "ncss",
-      "property": "民营企业",
-      "source": null,
-      "salary": "4.0-8.0K/月",
-      "degree": "专科及以上",
-      "needs_ai": false
-    },
-    "recruitment_type": "待核实线索",
-    "education": "专科及以上",
     "major": "",
     "verification_status": "lead",
     "verification_reason": "有校招信号但无法确认 2027 届",
@@ -19676,7 +19722,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -19725,7 +19771,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-01T02:13:00.870289+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -20244,7 +20290,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-27T05:01:22.506184+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -20292,7 +20338,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20340,7 +20386,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20388,7 +20434,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-29T03:44:12.439848+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20436,7 +20482,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20484,7 +20530,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-20T03:58:03.252378+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20532,7 +20578,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20579,7 +20625,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-23T01:29:50.631535+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20627,7 +20673,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-15T03:38:59.664215+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20674,7 +20720,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "bysjy",
@@ -20721,7 +20767,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -20768,7 +20814,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-01T02:13:00.870289+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "xjc",
@@ -20816,7 +20862,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -20862,7 +20908,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -20909,7 +20955,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-03T22:05:55.329710+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -20956,7 +21002,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21003,7 +21049,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-17T05:03:50.638653+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21050,7 +21096,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21096,7 +21142,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21142,7 +21188,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21188,7 +21234,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-14T03:13:06.520472+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21234,7 +21280,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-05T03:29:00.654106+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21280,7 +21326,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-28T02:13:53.635476+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21326,7 +21372,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-24T01:34:20.967369+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21372,7 +21418,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-23T01:29:50.631535+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21418,7 +21464,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-22T01:30:16.216257+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21464,7 +21510,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-20T01:48:54.283442+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21510,7 +21556,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-12T23:29:14.615505+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "zju-api",
@@ -21524,6 +21570,101 @@
     "verification_reason": "明确 2027，但正式秋招性质待核实",
     "role_family": "其他",
     "entry_type": "招聘公告/活动"
+  },
+  {
+    "job_id": "gov-mohrss:1c0e8bff4407ec38",
+    "dedup_key": "1c0e8bff4407ec38",
+    "source_id": "gov-mohrss",
+    "company_name": "奥士康科技股份有限公司",
+    "title": "设备维修岗",
+    "source_type": "public_notice",
+    "location": "湖南省",
+    "org_type": "public_institution",
+    "industry": "其他",
+    "job_type": "campus",
+    "publish_time": "2026-09-24",
+    "deadline": "2026-12-23",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37336099",
+    "backup_url": "",
+    "salary": "8000-8000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "专业技术人员 · 1、26-27届应届毕业生，机电一体化/智能制造专业； · 8000-8000元/月 · 招9人",
+    "tags": [
+      "行业:其他",
+      "待核实",
+      "其他重点城市"
+    ],
+    "match_score": 21,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "mohrss",
+      "province": "湖南省",
+      "area_code": "430000",
+      "salary": "8000-8000元/月",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "明确 2027，但正式秋招性质待核实",
+    "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
+    "job_id": "gov-mohrss:4a15989cecebf428",
+    "dedup_key": "4a15989cecebf428",
+    "source_id": "gov-mohrss",
+    "company_name": "长沙都正生物科技股份有限公司",
+    "title": "分析测试员",
+    "source_type": "public_notice",
+    "location": "湖南省",
+    "org_type": "public_institution",
+    "industry": "医疗/医药",
+    "job_type": "campus",
+    "publish_time": "2026-09-24",
+    "deadline": "2026-12-23",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331288",
+    "backup_url": "",
+    "salary": "5000-9000元/月",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "专业技术人员 · 1.本科及以上学历，药学、药物分析等相关专业，应届毕业生；2.了解液相色谱、质谱等仪器基础原理，熟悉药物分析相关理论知识优先；3.严格遵守实验室操作规范与GCP相关要求。 · 5000-9000元/月 · 招9人",
+    "tags": [
+      "行业:医疗/医药",
+      "待核实",
+      "其他重点城市",
+      "非2027正式秋招"
+    ],
+    "match_score": 21,
+    "source_confidence": 70,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "mohrss",
+      "province": "湖南省",
+      "area_code": "430000",
+      "salary": "5000-9000元/月",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "有校招信号但无法确认 2027 届",
+    "role_family": "其他",
+    "entry_type": "岗位"
   },
   {
     "job_id": "gov-mohrss:ef8814b3dfc2cfff",
@@ -21556,7 +21697,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-26T05:01:04.324222+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -21604,7 +21745,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -21652,7 +21793,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-04T11:31:37.961567+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "mohrss",
@@ -21700,7 +21841,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21749,7 +21890,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21798,7 +21939,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-27T02:04:15.292346+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21847,7 +21988,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-27T02:04:15.292346+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21896,7 +22037,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21945,7 +22086,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -21994,7 +22135,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22043,7 +22184,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22092,7 +22233,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-18T01:01:06.029763+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22141,7 +22282,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-18T01:01:06.029763+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22190,7 +22331,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-18T01:01:06.029763+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22239,7 +22380,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22288,7 +22429,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22337,7 +22478,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22386,7 +22527,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22435,7 +22576,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22484,7 +22625,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22533,7 +22674,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-10T04:36:57.569912+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22582,7 +22723,7 @@
     "status": "new",
     "seen_count": 2,
     "first_seen": "2026-11-11T02:45:52.517861+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22631,7 +22772,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-11T02:45:52.517861+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22680,7 +22821,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-11T02:45:52.517861+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22729,7 +22870,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-12T03:48:19.086654+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22778,7 +22919,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-14T03:13:06.520472+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22827,7 +22968,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22876,7 +23017,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22925,7 +23066,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -22974,7 +23115,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23023,7 +23164,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23072,7 +23213,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23121,7 +23262,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23170,7 +23311,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23219,7 +23360,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23227,6 +23368,55 @@
       "recruitment_type": "校园招聘",
       "nature": "校招",
       "category": "建筑施工现场管理",
+      "needs_ai": false
+    },
+    "recruitment_type": "待核实线索",
+    "education": "",
+    "major": "",
+    "verification_status": "lead",
+    "verification_reason": "有校招信号但无法确认 2027 届",
+    "role_family": "其他",
+    "entry_type": "岗位"
+  },
+  {
+    "job_id": "cn-iguopin:d92089180f4ca958",
+    "dedup_key": "d92089180f4ca958",
+    "source_id": "cn-iguopin",
+    "company_name": "东方电子股份有限公司",
+    "title": "电气设计工程师（烟台）",
+    "source_type": "aggregator",
+    "location": "烟台-芝罘区",
+    "org_type": "aggregator",
+    "industry": "其他",
+    "job_type": "campus",
+    "publish_time": "2026-09-08",
+    "deadline": "2026-12-06",
+    "official_url": "https://www.iguopin.com/job/detail?id=217332075273913510",
+    "backup_url": "",
+    "salary": "",
+    "employment_type": "",
+    "identifier": "",
+    "jd_text": "校园招聘 · 校招 · 成套设备_电气设计 · 本科 · 应届生",
+    "tags": [
+      "行业:其他",
+      "待核实",
+      "其他重点城市",
+      "非2027正式秋招"
+    ],
+    "match_score": 19,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "iguopin",
+      "salary": "",
+      "recruitment_type": "校园招聘",
+      "nature": "校招",
+      "category": "成套设备_电气设计",
       "needs_ai": false
     },
     "recruitment_type": "待核实线索",
@@ -23268,7 +23458,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -23317,7 +23507,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-16T01:19:29.058930+00:00",
-    "last_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
