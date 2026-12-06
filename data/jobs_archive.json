@@ -1,5 +1,137 @@
 [
   {
+    "dedup_key": "f73ed2bba5c5e598",
+    "source_id": "gov-mohrss",
+    "company_name": "蓝思科技(湘潭)有限公司",
+    "title": "综合管理类专员",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331810",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 72
+  },
+  {
+    "dedup_key": "f81fe7332539fd7d",
+    "source_id": "gov-mohrss",
+    "company_name": "湖南省国创电力有限公司",
+    "title": "销售、国际销售、国际跟单",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331579",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 31
+  },
+  {
+    "dedup_key": "51fc776f3277a202",
+    "source_id": "gov-mohrss",
+    "company_name": "华天酒店集团股份有限公司",
+    "title": "管培生（营销方向、房务方向、餐饮方向）",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331117",
+    "first_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "4a15989cecebf428",
+    "source_id": "gov-mohrss",
+    "company_name": "长沙都正生物科技股份有限公司",
+    "title": "分析测试员",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331288",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "69efd1b738b60060",
+    "source_id": "edu-sysu",
+    "company_name": "国联民生证券承销保荐有限公司",
+    "title": "国联民生证券承销保荐有限公司2026年秋季校园招聘",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/teachin/view/id/175339",
+    "first_seen": "2026-12-03T22:05:55.329710+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "2dd88306a24ce946",
+    "source_id": "cn-iguopin",
+    "company_name": "中青博联整合营销顾问股份有限公司",
+    "title": "策划助理-2027届",
+    "location": "成都市-高新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=217192512559776735",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 77
+  },
+  {
+    "dedup_key": "3aec8ca53e4f5dac",
+    "source_id": "cn-iguopin",
+    "company_name": "中青博联整合营销顾问股份有限公司",
+    "title": "会展客户专员-2027校招",
+    "location": "成都-武侯区",
+    "official_url": "https://www.iguopin.com/job/detail?id=217192110628013038",
+    "first_seen": "2026-12-03T22:05:55.329710+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 77
+  },
+  {
+    "dedup_key": "19e55999d83c54eb",
+    "source_id": "gov-mohrss",
+    "company_name": "威胜集团有限公司",
+    "title": "HRBP",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331227",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "1c0e8bff4407ec38",
+    "source_id": "gov-mohrss",
+    "company_name": "奥士康科技股份有限公司",
+    "title": "设备维修岗",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37336099",
+    "first_seen": "2026-12-05T04:20:10.092613+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "41b3d009f7a8bdab",
+    "source_id": "gov-mohrss",
+    "company_name": "江苏国润机械制造有限公司",
+    "title": "设备维修工",
+    "location": "江苏省",
+    "official_url": "https://www.js365job.com/recruitment/findJobDetail?jobId=1710934465786548225&amp;companyId=1427871164123729921",
+    "first_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "2ebe16553eb358c2",
+    "source_id": "gov-mohrss",
+    "company_name": "上海信智精密光学有限公司",
+    "title": "营业技术",
+    "location": "上海市嘉定区",
+    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=3124805",
+    "first_seen": "2026-12-04T11:31:37.961567+00:00",
+    "last_seen": "2026-12-05T04:20:10.092613+00:00",
+    "archived_at": "2026-12-06T03:55:48.165303+00:00",
+    "match_score": 21
+  },
+  {
     "dedup_key": "616378da22a00522",
     "source_id": "gov-mohrss",
     "company_name": "湖南国际贸易集团有限公司",
@@ -106,18 +238,6 @@
     "last_seen": "2026-12-03T22:05:55.329710+00:00",
     "archived_at": "2026-12-04T11:31:37.961567+00:00",
     "match_score": 84
-  },
-  {
-    "dedup_key": "f73ed2bba5c5e598",
-    "source_id": "gov-mohrss",
-    "company_name": "蓝思科技(湘潭)有限公司",
-    "title": "综合管理类专员",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331810",
-    "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-03T22:05:55.329710+00:00",
-    "archived_at": "2026-12-04T11:31:37.961567+00:00",
-    "match_score": 72
   },
   {
     "dedup_key": "6c21a30a24bff587",
@@ -334,18 +454,6 @@
     "last_seen": "2026-12-02T18:13:05.162750+00:00",
     "archived_at": "2026-12-03T22:05:55.329710+00:00",
     "match_score": 84
-  },
-  {
-    "dedup_key": "f81fe7332539fd7d",
-    "source_id": "gov-mohrss",
-    "company_name": "湖南省国创电力有限公司",
-    "title": "销售、国际销售、国际跟单",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331579",
-    "first_seen": "2026-11-30T04:13:38.933778+00:00",
-    "last_seen": "2026-12-02T18:13:05.162750+00:00",
-    "archived_at": "2026-12-03T22:05:55.329710+00:00",
-    "match_score": 31
   },
   {
     "dedup_key": "eb2f8dcff0d39fb2",
@@ -576,18 +684,6 @@
     "match_score": 29
   },
   {
-    "dedup_key": "51fc776f3277a202",
-    "source_id": "gov-mohrss",
-    "company_name": "华天酒店集团股份有限公司",
-    "title": "管培生（营销方向、房务方向、餐饮方向）",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331117",
-    "first_seen": "2026-12-01T11:45:40.317575+00:00",
-    "last_seen": "2026-12-02T18:13:05.162750+00:00",
-    "archived_at": "2026-12-03T22:05:55.329710+00:00",
-    "match_score": 29
-  },
-  {
     "dedup_key": "14db97b77fec26a3",
     "source_id": "gov-mohrss",
     "company_name": "无锡市艾尔福叶片有限公司",
@@ -667,18 +763,6 @@
     "location": "广东",
     "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=XELbQzVu1hBRTYruDtsPxV",
     "first_seen": "2026-12-02T18:13:05.162750+00:00",
-    "last_seen": "2026-12-02T18:13:05.162750+00:00",
-    "archived_at": "2026-12-03T22:05:55.329710+00:00",
-    "match_score": 21
-  },
-  {
-    "dedup_key": "4a15989cecebf428",
-    "source_id": "gov-mohrss",
-    "company_name": "长沙都正生物科技股份有限公司",
-    "title": "分析测试员",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331288",
-    "first_seen": "2026-12-01T11:45:40.317575+00:00",
     "last_seen": "2026-12-02T18:13:05.162750+00:00",
     "archived_at": "2026-12-03T22:05:55.329710+00:00",
     "match_score": 21
@@ -886,18 +970,6 @@
     "last_seen": "2026-12-01T11:45:40.317575+00:00",
     "archived_at": "2026-12-02T18:13:05.162750+00:00",
     "match_score": 31
-  },
-  {
-    "dedup_key": "69efd1b738b60060",
-    "source_id": "edu-sysu",
-    "company_name": "国联民生证券承销保荐有限公司",
-    "title": "国联民生证券承销保荐有限公司2026年秋季校园招聘",
-    "location": "中山大学·南校园",
-    "official_url": "https://career.sysu.edu.cn/teachin/view/id/175339",
-    "first_seen": "2026-11-18T04:17:40.579163+00:00",
-    "last_seen": "2026-12-01T11:45:40.317575+00:00",
-    "archived_at": "2026-12-02T18:13:05.162750+00:00",
-    "match_score": 29
   },
   {
     "dedup_key": "416c37b36bec70e7",
@@ -16447,30 +16519,6 @@
     "location": "广东",
     "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=P14xfG4knK9MYhxGyWqNin",
     "first_seen": "2026-10-14T23:35:54.961901+00:00",
-    "last_seen": "2026-10-14T23:35:54.961901+00:00",
-    "archived_at": "2026-10-16T01:19:29.058930+00:00",
-    "match_score": 77
-  },
-  {
-    "dedup_key": "2dd88306a24ce946",
-    "source_id": "cn-iguopin",
-    "company_name": "中青博联整合营销顾问股份有限公司",
-    "title": "策划助理-2027届",
-    "location": "成都市-高新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=217192512559776735",
-    "first_seen": "2026-09-23T23:21:30.660081+00:00",
-    "last_seen": "2026-10-14T23:35:54.961901+00:00",
-    "archived_at": "2026-10-16T01:19:29.058930+00:00",
-    "match_score": 77
-  },
-  {
-    "dedup_key": "3aec8ca53e4f5dac",
-    "source_id": "cn-iguopin",
-    "company_name": "中青博联整合营销顾问股份有限公司",
-    "title": "会展客户专员-2027校招",
-    "location": "成都-武侯区",
-    "official_url": "https://www.iguopin.com/job/detail?id=217192110628013038",
-    "first_seen": "2026-09-23T23:21:30.660081+00:00",
     "last_seen": "2026-10-14T23:35:54.961901+00:00",
     "archived_at": "2026-10-16T01:19:29.058930+00:00",
     "match_score": 77
@@ -119946,54 +119994,6 @@
     "title": "春语秋校园运营实习（全国高校）",
     "location": "杭州",
     "official_url": "https://www.shixiseng.com/intern/inn_g20xg7xhtjjd",
-    "first_seen": "2026-09-02T06:25:45.283188+00:00",
-    "last_seen": "2026-09-02T06:25:45.283188+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 16
-  },
-  {
-    "dedup_key": "7d13844ee66eb201",
-    "source_id": "sxs-intern",
-    "company_name": "实习僧",
-    "title": "平面实习",
-    "location": "北京",
-    "official_url": "https://www.shixiseng.com/intern/inn_kqdnzcxydlzg",
-    "first_seen": "2026-09-02T06:25:45.283188+00:00",
-    "last_seen": "2026-09-02T06:25:45.283188+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 16
-  },
-  {
-    "dedup_key": "f22e00258ad3604c",
-    "source_id": "sxs-intern",
-    "company_name": "实习僧",
-    "title": "才发展实习",
-    "location": "北京",
-    "official_url": "https://www.shixiseng.com/intern/inn_jd8lyxlprpzi",
-    "first_seen": "2026-09-02T06:25:45.283188+00:00",
-    "last_seen": "2026-09-02T06:25:45.283188+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 16
-  },
-  {
-    "dedup_key": "b0b0fd353fa6c6fd",
-    "source_id": "sxs-intern",
-    "company_name": "实习僧",
-    "title": "部实习",
-    "location": "北京",
-    "official_url": "https://www.shixiseng.com/intern/inn_n6n26xwlnya9",
-    "first_seen": "2026-09-02T06:25:45.283188+00:00",
-    "last_seen": "2026-09-02T06:25:45.283188+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 16
-  },
-  {
-    "dedup_key": "d09f4424cd08b9a6",
-    "source_id": "sxs-intern",
-    "company_name": "实习僧",
-    "title": "业化实习（）",
-    "location": "上海",
-    "official_url": "https://www.shixiseng.com/intern/inn_wmshe7b11f1u",
     "first_seen": "2026-09-02T06:25:45.283188+00:00",
     "last_seen": "2026-09-02T06:25:45.283188+00:00",
     "archived_at": "2026-09-09T06:41:44.597728+00:00",
