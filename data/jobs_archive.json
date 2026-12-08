@@ -1,5 +1,53 @@
 [
   {
+    "dedup_key": "c441961044841e27",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 上海埃迪希科技服务有限公司",
+    "title": "仪电智算2027届校园招聘专场宣讲",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=c5003b1b-997a-3c1c-f9b3-ba4bfb0b336e",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-01T12:01:57.011763+00:00",
+    "archived_at": "2026-12-08T08:28:09.116144+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "95d9539a7665268d",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 大连医科大学附属第二医院",
+    "title": "筑梦二院，医路同行——大连医科大学附属第二医院2027届校园招聘宣讲会",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=1a54cd0b-a72f-ddaa-567a-109e800dd876",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-01T12:01:57.011763+00:00",
+    "archived_at": "2026-12-08T08:28:09.116144+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "ad72486d82fcf70c",
+    "source_id": "edu-fudan",
+    "company_name": "辽宁省2024年度选调应届优秀大学毕业生工作公告 复旦大学职业教育发展服务中心 2024-03-18",
+    "title": "辽宁省2024年度选调应届优秀大学毕业生工作公告 复旦大学职业教育发展服务中心 2024-03-18",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/xiaozhao.html?type=2&id=39d38e39-f003-ae73-098a-9e400c291677",
+    "first_seen": "2026-06-22T05:14:48.317397+00:00",
+    "last_seen": "2026-12-01T12:01:57.011763+00:00",
+    "archived_at": "2026-12-08T08:28:09.116144+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "1c291204175a7c8d",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 上海寰宇物流装备有限公司",
+    "title": "中远海运发展所属上海寰宇2027届全球校园宣讲会",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=6716b238-ad25-5b94-46a2-6bb339d6cce2",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-01T12:01:57.011763+00:00",
+    "archived_at": "2026-12-08T08:28:09.116144+00:00",
+    "match_score": 21
+  },
+  {
     "dedup_key": "41b3d009f7a8bdab",
     "source_id": "gov-mohrss",
     "company_name": "江苏国润机械制造有限公司",
@@ -119950,53 +119998,5 @@
     "last_seen": "2026-09-06T06:30:04.646005+00:00",
     "archived_at": "2026-09-09T06:41:44.597728+00:00",
     "match_score": 34
-  },
-  {
-    "dedup_key": "9c4abf34b5ed5528",
-    "source_id": "edu-fudan",
-    "company_name": "广东中科微精光子制造科技有限公司",
-    "title": "电气控制工程师",
-    "location": "复旦大学",
-    "official_url": "https://career.fudan.edu.cn/Zhaopin/zhiweiDetail.html?jobtype=1&id=32a1bbbb-da56-ca57-1b2a-39cd8f1727a4",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 34
-  },
-  {
-    "dedup_key": "930766d9cc979e94",
-    "source_id": "edu-fudan",
-    "company_name": "中国银行股份有限公司上海市分行2027年秋季",
-    "title": "中国银行股份有限公司上海市分行2027年秋季招聘简章",
-    "location": "复旦大学",
-    "official_url": "https://career.fudan.edu.cn/Zhaopin/xiaozhao.html?type=1&id=ab10533d-a151-581a-8a0b-826cc21e9b61",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 32
-  },
-  {
-    "dedup_key": "0b4a949d715c84c9",
-    "source_id": "gh-gitlab",
-    "company_name": "gitlab",
-    "title": "Intermediate Fullstack Engineer - Data Products",
-    "location": "Bangalore, India",
-    "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8623751002",
-    "first_seen": "2026-07-22T04:52:12.431499+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 30
-  },
-  {
-    "dedup_key": "7fb8057f09ca7e40",
-    "source_id": "gh-gitlab",
-    "company_name": "gitlab",
-    "title": "Senior Fullstack Engineer - Data Products",
-    "location": "Bangalore, India",
-    "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8623763002",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 30
   }
 ]

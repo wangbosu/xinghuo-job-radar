@@ -2,18 +2,18 @@
   "ashby-posthog": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:01:57.095954+00:00",
+    "last_success_at": "2026-12-08T08:28:09.183946+00:00",
     "last_error": "",
-    "last_count": 9,
+    "last_count": 11,
     "peak_count": 21,
     "alert": ""
   },
   "gh-gitlab": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:01:57.412494+00:00",
+    "last_success_at": "2026-12-08T08:28:09.461040+00:00",
     "last_error": "",
-    "last_count": 241,
+    "last_count": 229,
     "peak_count": 251,
     "alert": ""
   },
@@ -83,16 +83,16 @@
   "edu-fudan": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:02:18.256028+00:00",
+    "last_success_at": "2026-12-08T08:28:57.589568+00:00",
     "last_error": "",
-    "last_count": 34,
+    "last_count": 40,
     "peak_count": 40,
     "alert": ""
   },
   "edu-nju": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:02:30.044320+00:00",
+    "last_success_at": "2026-12-08T08:29:12.572590+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 11,
@@ -101,11 +101,11 @@
   "edu-sjtu": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:03:00.086955+00:00",
+    "last_success_at": "2026-12-08T08:29:42.617794+00:00",
     "last_error": "",
-    "last_count": 3,
+    "last_count": 7,
     "peak_count": 181,
-    "alert": "抓取量骤降 181→3（疑似部分失效）"
+    "alert": "抓取量骤降 181→7（疑似部分失效）"
   },
   "edu-zju": {
     "consecutive_failures": 0,
@@ -155,7 +155,7 @@
   "cn-nio": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:02:07.791794+00:00",
+    "last_success_at": "2026-12-08T08:28:40.948453+00:00",
     "last_error": "",
     "last_count": 10,
     "peak_count": 10,
@@ -290,16 +290,16 @@
   "nk-intern": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:03:53.562680+00:00",
+    "last_success_at": "2026-12-08T08:31:35.475867+00:00",
     "last_error": "",
-    "last_count": 14,
+    "last_count": 19,
     "peak_count": 20,
     "alert": ""
   },
   "nk-campus": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:04:47.217969+00:00",
+    "last_success_at": "2026-12-08T08:32:35.106777+00:00",
     "last_error": "",
     "last_count": 19,
     "peak_count": 22,
@@ -308,9 +308,9 @@
   "sxs-intern": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-01T12:05:12.681869+00:00",
+    "last_success_at": "2026-12-08T08:32:59.602836+00:00",
     "last_error": "",
-    "last_count": 148,
+    "last_count": 150,
     "peak_count": 155,
     "alert": ""
   },
