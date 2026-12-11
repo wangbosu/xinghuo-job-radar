@@ -1,5 +1,53 @@
 [
   {
+    "dedup_key": "10ac9b981a078a06",
+    "source_id": "edu-fudan",
+    "company_name": "青囊X锐，广药聘U2.0——广药集团2027",
+    "title": "青囊X锐，广药聘U2.0——广药集团2027校园招聘正式启动！",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/xiaozhao.html?type=1&id=e953b533-3fbf-3615-e73d-f5d92d3e6f97",
+    "first_seen": "2026-12-08T08:28:09.116144+00:00",
+    "last_seen": "2026-12-08T08:28:09.116144+00:00",
+    "archived_at": "2026-12-11T12:13:23.088729+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "a3dd3257fc71052d",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 凯捷咨询（中国）有限公司",
+    "title": "凯捷中国27届校招专场宣讲&”AI在当下工业世界的展开进程”主题分享与交流",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=41a908a2-2bd2-10d3-8b1f-c29a4dda9a70",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-08T08:28:09.116144+00:00",
+    "archived_at": "2026-12-11T12:13:23.088729+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "ca6833c2146f79a4",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 苏州聚复科技股份有限公司",
+    "title": "聚复科技2027校园招聘会",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=d47ad600-6410-52ee-14ed-2cf9e3e49ea4",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-08T08:28:09.116144+00:00",
+    "archived_at": "2026-12-11T12:13:23.088729+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "db55d67e02dc53e2",
+    "source_id": "edu-fudan",
+    "company_name": "举办用人单位： 银行间市场清算所股份有限公司",
+    "title": "银行间市场清算所股份有限公司2027年度校园招聘宣讲会",
+    "location": "复旦大学",
+    "official_url": "https://career.fudan.edu.cn/Zhaopin/zuijin.html?id=22577900-f46e-a781-057c-1ca6ce650038",
+    "first_seen": "2026-12-01T12:01:57.011763+00:00",
+    "last_seen": "2026-12-08T08:28:09.116144+00:00",
+    "archived_at": "2026-12-11T12:13:23.088729+00:00",
+    "match_score": 26
+  },
+  {
     "dedup_key": "f73ed2bba5c5e598",
     "source_id": "gov-mohrss",
     "company_name": "蓝思科技(湘潭)有限公司",
@@ -119950,53 +119998,5 @@
     "last_seen": "2026-09-06T06:30:04.646005+00:00",
     "archived_at": "2026-09-09T06:41:44.597728+00:00",
     "match_score": 87
-  },
-  {
-    "dedup_key": "ebbbc4e4b7eddf41",
-    "source_id": "nk-campus",
-    "company_name": "牛客网·校招",
-    "title": "【2027秋】空调-算法工程师(J16376)",
-    "location": "宁波",
-    "official_url": "https://www.nowcoder.com/jobs/detail/465525?deliverSource=1&pageSource=5001&channel=npJobTab&logid=2561baef9f9a3142bb7c5dcc51e40ceb",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 85
-  },
-  {
-    "dedup_key": "12d606bb0e8a18d6",
-    "source_id": "nk-intern",
-    "company_name": "牛客网·实习",
-    "title": "产品经理—校.招可转正",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/198561?deliverSource=1&pageSource=5001&channel=npJobTab&logid=c19c00bce6e71112492a0f590aa71a16",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 81
-  },
-  {
-    "dedup_key": "7f7023de99a9a1d7",
-    "source_id": "gh-gitlab",
-    "company_name": "gitlab",
-    "title": "Senior People Analytics Analyst",
-    "location": "Remote, United States",
-    "official_url": "https://job-boards.greenhouse.io/gitlab/jobs/8617615002",
-    "first_seen": "2026-08-02T04:59:59.118116+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 78
-  },
-  {
-    "dedup_key": "81a092533f48ad6c",
-    "source_id": "nk-intern",
-    "company_name": "牛客网·实习",
-    "title": "产品经理-基础岗多base（实习）",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/426715?deliverSource=1&pageSource=5001&channel=npJobTab&logid=c19c00bce6e71112492a0f590aa71a16",
-    "first_seen": "2026-09-06T06:30:04.646005+00:00",
-    "last_seen": "2026-09-06T06:30:04.646005+00:00",
-    "archived_at": "2026-09-09T06:41:44.597728+00:00",
-    "match_score": 75
   }
 ]
