@@ -1,5 +1,101 @@
 [
   {
+    "dedup_key": "d8f038ba419c8dd8",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 激光工艺研发工程师",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f881e71196a618f43807",
+    "first_seen": "2026-12-15T16:47:24.502094+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "b717590b86d05933",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 客户项目工程师-韩语",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d9a0443154813049a762b",
+    "first_seen": "2026-12-15T16:47:24.502094+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 70
+  },
+  {
+    "dedup_key": "6a717a59b6e022e0",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 客户项目工程师-英语",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d98df43154813049a75dd",
+    "first_seen": "2026-12-15T16:47:24.502094+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 70
+  },
+  {
+    "dedup_key": "f73ed2bba5c5e598",
+    "source_id": "gov-mohrss",
+    "company_name": "蓝思科技(湘潭)有限公司",
+    "title": "综合管理类专员",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331810",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 72
+  },
+  {
+    "dedup_key": "0bbedbba7c692709",
+    "source_id": "gov-mohrss",
+    "company_name": "长沙都正生物科技股份有限公司",
+    "title": "储备项目经理",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331288",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 31
+  },
+  {
+    "dedup_key": "a347c24335a0efec",
+    "source_id": "edu-zju",
+    "company_name": "27届曼伦秋季",
+    "title": "27届曼伦秋季校园招聘会",
+    "location": "浙江大学·紫金港校区尧坤楼222传化厅",
+    "official_url": "https://www.career.zju.edu.cn/jyxt/sczp/xjhgl/ckXjhgwXq.zf?xjhbh=050c6b9c5dca075feecfaf5986d170c3&dwxxid=761C0E152E8124AFE055000000000001",
+    "first_seen": "2026-11-04T02:59:54.208186+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 61
+  },
+  {
+    "dedup_key": "8909a5be8edd11e1",
+    "source_id": "gov-mohrss",
+    "company_name": "威胜集团有限公司",
+    "title": "财务专员",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331227",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 36
+  },
+  {
+    "dedup_key": "cc75107e39a27785",
+    "source_id": "cn-iguopin",
+    "company_name": "上海恩三青年发展促进中心",
+    "title": "主任助理",
+    "location": "上海-黄浦区",
+    "official_url": "https://www.iguopin.com/job/detail?id=193993331435375752",
+    "first_seen": "2026-12-14T10:43:34.880698+00:00",
+    "last_seen": "2026-12-16T10:12:00.893887+00:00",
+    "archived_at": "2026-12-17T03:14:24.697874+00:00",
+    "match_score": 19
+  },
+  {
     "dedup_key": "0d5cb3741b3778f8",
     "source_id": "gov-mohrss",
     "company_name": "岳阳汇川技术有限公司",
@@ -624,18 +720,6 @@
     "match_score": 19
   },
   {
-    "dedup_key": "d8f038ba419c8dd8",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 激光工艺研发工程师",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f881e71196a618f43807",
-    "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-12-13T09:59:01.109917+00:00",
-    "archived_at": "2026-12-14T10:43:34.880698+00:00",
-    "match_score": 65
-  },
-  {
     "dedup_key": "b0a44ea5e804d21e",
     "source_id": "gov-qyzp",
     "company_name": "东方电气集团",
@@ -646,30 +730,6 @@
     "last_seen": "2026-12-13T09:59:01.109917+00:00",
     "archived_at": "2026-12-14T10:43:34.880698+00:00",
     "match_score": 83
-  },
-  {
-    "dedup_key": "b717590b86d05933",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 客户项目工程师-韩语",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d9a0443154813049a762b",
-    "first_seen": "2026-09-05T00:37:32.592380+00:00",
-    "last_seen": "2026-12-13T09:59:01.109917+00:00",
-    "archived_at": "2026-12-14T10:43:34.880698+00:00",
-    "match_score": 70
-  },
-  {
-    "dedup_key": "6a717a59b6e022e0",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 客户项目工程师-英语",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d98df43154813049a75dd",
-    "first_seen": "2026-09-05T00:37:32.592380+00:00",
-    "last_seen": "2026-12-13T09:59:01.109917+00:00",
-    "archived_at": "2026-12-14T10:43:34.880698+00:00",
-    "match_score": 70
   },
   {
     "dedup_key": "7e3f67a89468ff40",
@@ -754,30 +814,6 @@
     "last_seen": "2026-12-13T09:59:01.109917+00:00",
     "archived_at": "2026-12-14T10:43:34.880698+00:00",
     "match_score": 21
-  },
-  {
-    "dedup_key": "f73ed2bba5c5e598",
-    "source_id": "gov-mohrss",
-    "company_name": "蓝思科技(湘潭)有限公司",
-    "title": "综合管理类专员",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331810",
-    "first_seen": "2026-12-12T12:18:32.699606+00:00",
-    "last_seen": "2026-12-12T12:18:32.699606+00:00",
-    "archived_at": "2026-12-13T09:59:01.109917+00:00",
-    "match_score": 72
-  },
-  {
-    "dedup_key": "0bbedbba7c692709",
-    "source_id": "gov-mohrss",
-    "company_name": "长沙都正生物科技股份有限公司",
-    "title": "储备项目经理",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331288",
-    "first_seen": "2026-12-12T12:18:32.699606+00:00",
-    "last_seen": "2026-12-12T12:18:32.699606+00:00",
-    "archived_at": "2026-12-13T09:59:01.109917+00:00",
-    "match_score": 31
   },
   {
     "dedup_key": "51fc776f3277a202",
@@ -119958,42 +119994,6 @@
     "title": "2027届法务管理岗",
     "location": "广州-花都区",
     "official_url": "https://www.iguopin.com/job/detail?id=217349092823532708",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "3963e0cf6faa7bec",
-    "source_id": "cn-iguopin",
-    "company_name": "中国移动通信集团浙江有限公司",
-    "title": "技术销售（客户经理）-省公司",
-    "location": "杭州",
-    "official_url": "https://www.iguopin.com/job/detail?id=217294886108398763",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "e14d4d6a1c759ee2",
-    "source_id": "cn-iguopin",
-    "company_name": "中国移动通信集团浙江有限公司",
-    "title": "动力运维工程师（暖通方向）-省公司",
-    "location": "杭州",
-    "official_url": "https://www.iguopin.com/job/detail?id=217294882350302379",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "0a5780f14d795a7b",
-    "source_id": "cn-iguopin",
-    "company_name": "内蒙古优然牧业有限责任公司",
-    "title": "2027届校招-人事行政培训生",
-    "location": "呼伦贝尔-阿荣旗",
-    "official_url": "https://www.iguopin.com/job/detail?id=217327569719002278",
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
     "last_seen": "2026-09-09T01:03:22.991738+00:00",
     "archived_at": "2026-09-10T00:51:29.885800+00:00",
