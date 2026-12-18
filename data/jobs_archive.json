@@ -1,5 +1,89 @@
 [
   {
+    "dedup_key": "be4b0b617a1b55a3",
+    "source_id": "edu-sysu",
+    "company_name": "新东方华南区",
+    "title": "新东方华南区2027秋招-研后补录专场宣讲",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/998069",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 69
+  },
+  {
+    "dedup_key": "06b8ffe7f420343e",
+    "source_id": "gov-mohrss",
+    "company_name": "湖南湘江研究院有限责任公司",
+    "title": "咨询顾问",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=36958441",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 63
+  },
+  {
+    "dedup_key": "4bbf15a3cf38f0e1",
+    "source_id": "gov-mohrss",
+    "company_name": "岳阳汇川技术有限公司",
+    "title": "工艺工程师（校招）",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37051211",
+    "first_seen": "2026-12-17T03:14:24.697874+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 26
+  },
+  {
+    "dedup_key": "2325c243aa881425",
+    "source_id": "gov-mohrss",
+    "company_name": "上海璠海船舶配件有限公司",
+    "title": "商务助理",
+    "location": "上海市青浦区",
+    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=3157535",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 87
+  },
+  {
+    "dedup_key": "b4c4a676d32b51de",
+    "source_id": "edu-xidian",
+    "company_name": "电商独角兽-掌上先机/慧策",
+    "title": "电商独角兽-掌上先机/慧策-校园招聘 进行中 单位：北京掌上先机网络科技有限公司 时间：2026-12-17",
+    "location": "job.xidian.edu.cn",
+    "official_url": "https://job.xidian.edu.cn/campus/view/id/758826",
+    "first_seen": "2026-12-17T03:14:24.697874+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 26
+  },
+  {
+    "dedup_key": "ec9c5b6b42ef49b4",
+    "source_id": "gov-mohrss",
+    "company_name": "浙江圣达生物药业股份有限公司",
+    "title": "中控员",
+    "location": "浙江省天台县",
+    "official_url": "https://www.zjhr.com/010/client/index7.jsp?column1=8a129366a27a33eb01a27cc80ff60756&column2=1&t=1574133601459",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "3c5cb81f0f07e823",
+    "source_id": "gov-mohrss",
+    "company_name": "江阴市领创人才开发有限公司",
+    "title": "矿产品检测员",
+    "location": "江苏省江阴市",
+    "official_url": "https://www.js365job.com/recruitment/findJobDetail?jobId=2132277075150598145&amp;companyId=1988160405948829697",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-17T03:14:24.697874+00:00",
+    "archived_at": "2026-12-18T02:16:47.848387+00:00",
+    "match_score": 21
+  },
+  {
     "dedup_key": "d8f038ba419c8dd8",
     "source_id": "cn-catl",
     "company_name": "宁德时代",
@@ -538,18 +622,6 @@
     "last_seen": "2026-12-14T10:43:34.880698+00:00",
     "archived_at": "2026-12-15T16:47:24.502094+00:00",
     "match_score": 77
-  },
-  {
-    "dedup_key": "be4b0b617a1b55a3",
-    "source_id": "edu-sysu",
-    "company_name": "新东方华南区",
-    "title": "新东方华南区2027秋招-研后补录专场宣讲",
-    "location": "中山大学·南校园",
-    "official_url": "https://career.sysu.edu.cn/campus/view/id/998069",
-    "first_seen": "2026-12-14T10:43:34.880698+00:00",
-    "last_seen": "2026-12-14T10:43:34.880698+00:00",
-    "archived_at": "2026-12-15T16:47:24.502094+00:00",
-    "match_score": 69
   },
   {
     "dedup_key": "676dd0156ca0f609",
@@ -1702,18 +1774,6 @@
     "last_seen": "2026-12-07T04:15:34.451649+00:00",
     "archived_at": "2026-12-08T08:10:59.264911+00:00",
     "match_score": 26
-  },
-  {
-    "dedup_key": "06b8ffe7f420343e",
-    "source_id": "gov-mohrss",
-    "company_name": "湖南湘江研究院有限责任公司",
-    "title": "咨询顾问",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=36958441",
-    "first_seen": "2026-12-06T03:55:48.165303+00:00",
-    "last_seen": "2026-12-07T04:15:34.451649+00:00",
-    "archived_at": "2026-12-08T08:10:59.264911+00:00",
-    "match_score": 63
   },
   {
     "dedup_key": "10bdcdd2af7f0ebb",
@@ -4486,18 +4546,6 @@
     "last_seen": "2026-11-25T05:25:24.283624+00:00",
     "archived_at": "2026-11-26T05:01:04.324222+00:00",
     "match_score": 24
-  },
-  {
-    "dedup_key": "4bbf15a3cf38f0e1",
-    "source_id": "gov-mohrss",
-    "company_name": "岳阳汇川技术有限公司",
-    "title": "工艺工程师（校招）",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37051211",
-    "first_seen": "2026-11-25T05:25:24.283624+00:00",
-    "last_seen": "2026-11-25T05:25:24.283624+00:00",
-    "archived_at": "2026-11-26T05:01:04.324222+00:00",
-    "match_score": 26
   },
   {
     "dedup_key": "5cefa0a6c89f5dcd",
@@ -119946,54 +119994,6 @@
     "title": "门卫",
     "location": "上海市长宁区",
     "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=2924340",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "2ac2b6d107a6a77c",
-    "source_id": "gov-mohrss",
-    "company_name": "上海亚中贸易发展有限公司",
-    "title": "普工",
-    "location": "上海市松江区",
-    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=2921976",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "3ff0324cee5234ed",
-    "source_id": "gov-mohrss",
-    "company_name": "上海正特焊接器材制造有限公司",
-    "title": "维修学徒",
-    "location": "上海市嘉定区",
-    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=2922091",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "be323d0bc6d4552b",
-    "source_id": "gov-mohrss",
-    "company_name": "上海考思客人才服务有限公司",
-    "title": "驾驶员（浦江海关）",
-    "location": "上海市长宁区",
-    "official_url": "https://jobs.rsj.sh.gov.cn/ggzp-shrs/index.html#/jobDetails?id=2922067",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "388bbf131c944dff",
-    "source_id": "cn-iguopin",
-    "company_name": "中建六局第八建设有限公司",
-    "title": "2027届法务管理岗",
-    "location": "广州-花都区",
-    "official_url": "https://www.iguopin.com/job/detail?id=217349092823532708",
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
     "last_seen": "2026-09-09T01:03:22.991738+00:00",
     "archived_at": "2026-09-10T00:51:29.885800+00:00",
