@@ -1,5 +1,65 @@
 [
   {
+    "dedup_key": "51fc776f3277a202",
+    "source_id": "gov-mohrss",
+    "company_name": "华天酒店集团股份有限公司",
+    "title": "管培生（营销方向、房务方向、餐饮方向）",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331117",
+    "first_seen": "2026-12-20T01:54:48.640686+00:00",
+    "last_seen": "2026-12-20T01:54:48.640686+00:00",
+    "archived_at": "2026-12-21T02:01:12.408144+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "616378da22a00522",
+    "source_id": "gov-mohrss",
+    "company_name": "湖南国际贸易集团有限公司",
+    "title": "物流管理",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37335088",
+    "first_seen": "2026-12-20T01:54:48.640686+00:00",
+    "last_seen": "2026-12-20T01:54:48.640686+00:00",
+    "archived_at": "2026-12-21T02:01:12.408144+00:00",
+    "match_score": 69
+  },
+  {
+    "dedup_key": "1c0e8bff4407ec38",
+    "source_id": "gov-mohrss",
+    "company_name": "奥士康科技股份有限公司",
+    "title": "设备维修岗",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37336099",
+    "first_seen": "2026-12-20T01:54:48.640686+00:00",
+    "last_seen": "2026-12-20T01:54:48.640686+00:00",
+    "archived_at": "2026-12-21T02:01:12.408144+00:00",
+    "match_score": 21
+  },
+  {
+    "dedup_key": "19e55999d83c54eb",
+    "source_id": "gov-mohrss",
+    "company_name": "威胜集团有限公司",
+    "title": "HRBP",
+    "location": "湖南省",
+    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331227",
+    "first_seen": "2026-12-20T01:54:48.640686+00:00",
+    "last_seen": "2026-12-20T01:54:48.640686+00:00",
+    "archived_at": "2026-12-21T02:01:12.408144+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "f4ae7aa216dcf095",
+    "source_id": "gov-ncss",
+    "company_name": "厦门正通汽车集团有限公司",
+    "title": "人力资源管培生",
+    "location": "福建",
+    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=NozXitW23zTwpw4TgmCKdF",
+    "first_seen": "2026-12-16T10:12:00.893887+00:00",
+    "last_seen": "2026-12-20T01:54:48.640686+00:00",
+    "archived_at": "2026-12-21T02:01:12.408144+00:00",
+    "match_score": 58
+  },
+  {
     "dedup_key": "06b8ffe7f420343e",
     "source_id": "gov-mohrss",
     "company_name": "湖南湘江研究院有限责任公司",
@@ -46,30 +106,6 @@
     "last_seen": "2026-12-19T02:07:12.008062+00:00",
     "archived_at": "2026-12-20T01:54:48.640686+00:00",
     "match_score": 21
-  },
-  {
-    "dedup_key": "51fc776f3277a202",
-    "source_id": "gov-mohrss",
-    "company_name": "华天酒店集团股份有限公司",
-    "title": "管培生（营销方向、房务方向、餐饮方向）",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331117",
-    "first_seen": "2026-12-18T02:16:47.848387+00:00",
-    "last_seen": "2026-12-18T02:16:47.848387+00:00",
-    "archived_at": "2026-12-19T02:07:12.008062+00:00",
-    "match_score": 29
-  },
-  {
-    "dedup_key": "616378da22a00522",
-    "source_id": "gov-mohrss",
-    "company_name": "湖南国际贸易集团有限公司",
-    "title": "物流管理",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37335088",
-    "first_seen": "2026-12-18T02:16:47.848387+00:00",
-    "last_seen": "2026-12-18T02:16:47.848387+00:00",
-    "archived_at": "2026-12-19T02:07:12.008062+00:00",
-    "match_score": 69
   },
   {
     "dedup_key": "a82c178f097ea21a",
@@ -708,18 +744,6 @@
     "match_score": 24
   },
   {
-    "dedup_key": "1c0e8bff4407ec38",
-    "source_id": "gov-mohrss",
-    "company_name": "奥士康科技股份有限公司",
-    "title": "设备维修岗",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37336099",
-    "first_seen": "2026-12-13T09:59:01.109917+00:00",
-    "last_seen": "2026-12-14T10:43:34.880698+00:00",
-    "archived_at": "2026-12-15T16:47:24.502094+00:00",
-    "match_score": 21
-  },
-  {
     "dedup_key": "426d9e5bed304dbc",
     "source_id": "gov-mohrss",
     "company_name": "湖南省国创电力有限公司",
@@ -1114,18 +1138,6 @@
     "last_seen": "2026-12-13T09:59:01.109917+00:00",
     "archived_at": "2026-12-14T10:43:34.880698+00:00",
     "match_score": 21
-  },
-  {
-    "dedup_key": "19e55999d83c54eb",
-    "source_id": "gov-mohrss",
-    "company_name": "威胜集团有限公司",
-    "title": "HRBP",
-    "location": "湖南省",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37331227",
-    "first_seen": "2026-12-12T12:18:32.699606+00:00",
-    "last_seen": "2026-12-12T12:18:32.699606+00:00",
-    "archived_at": "2026-12-13T09:59:01.109917+00:00",
-    "match_score": 65
   },
   {
     "dedup_key": "05608ae9503c94ff",
@@ -119983,18 +119995,6 @@
     "location": "湖南省衡阳县",
     "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=36935874",
     "first_seen": "2026-06-22T05:14:48.317397+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "1312e768adb4a800",
-    "source_id": "gov-mohrss",
-    "company_name": "湖南联众建设集团有限公司",
-    "title": "公司质安部经理",
-    "location": "湖南省长沙县",
-    "official_url": "http://job.mohrss.gov.cn/cjobs/jobinfo/showDetail?aab001=37209570",
-    "first_seen": "2026-09-08T00:54:44.624250+00:00",
     "last_seen": "2026-09-09T01:03:22.991738+00:00",
     "archived_at": "2026-09-10T00:51:29.885800+00:00",
     "match_score": 0
