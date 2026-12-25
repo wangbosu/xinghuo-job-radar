@@ -1,5 +1,53 @@
 [
   {
+    "dedup_key": "bbb943aa59989447",
+    "source_id": "cn-netease",
+    "company_name": "网易",
+    "title": "信息流&直播投放-在线教育",
+    "location": "广州市",
+    "official_url": "https://hr.163.com/job-detail.html?positionId=80332",
+    "first_seen": "2026-12-24T03:13:39.571168+00:00",
+    "last_seen": "2026-12-24T03:13:39.571168+00:00",
+    "archived_at": "2026-12-25T03:03:13.813387+00:00",
+    "match_score": 59
+  },
+  {
+    "dedup_key": "6e246213ce4de6c6",
+    "source_id": "edu-sysu",
+    "company_name": "桃李未来",
+    "title": "桃李未来2027届教师岗春招提前批启动",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/998096",
+    "first_seen": "2026-12-22T03:55:29.802823+00:00",
+    "last_seen": "2026-12-24T03:13:39.571168+00:00",
+    "archived_at": "2026-12-25T03:03:13.813387+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "21463a8ec45c118d",
+    "source_id": "gov-ncss",
+    "company_name": "江苏华海顺供应链管理有限公司",
+    "title": "仓储项目管培生",
+    "location": "全国",
+    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=4eGCJZ3B2RvVsMfHqp52Wo",
+    "first_seen": "2026-12-24T03:13:39.571168+00:00",
+    "last_seen": "2026-12-24T03:13:39.571168+00:00",
+    "archived_at": "2026-12-25T03:03:13.813387+00:00",
+    "match_score": 29
+  },
+  {
+    "dedup_key": "208f814e9aba6099",
+    "source_id": "gov-ncss",
+    "company_name": "中智四川经济技术合作有限公司",
+    "title": "【大厂】信息审核岗+可应届",
+    "location": "四川",
+    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=XNcSsT2BWSRzwMuxZJf9kx",
+    "first_seen": "2026-12-23T03:18:33.511994+00:00",
+    "last_seen": "2026-12-24T03:13:39.571168+00:00",
+    "archived_at": "2026-12-25T03:03:13.813387+00:00",
+    "match_score": 21
+  },
+  {
     "dedup_key": "2e8afc7e3d5cc5c3",
     "source_id": "gov-mohrss",
     "company_name": "长沙都正生物科技股份有限公司",
@@ -2302,18 +2350,6 @@
     "last_seen": "2026-12-08T08:10:59.264911+00:00",
     "archived_at": "2026-12-09T07:39:54.885509+00:00",
     "match_score": 61
-  },
-  {
-    "dedup_key": "bbb943aa59989447",
-    "source_id": "cn-netease",
-    "company_name": "网易",
-    "title": "信息流&直播投放-在线教育",
-    "location": "广州市",
-    "official_url": "https://hr.163.com/job-detail.html?positionId=80332",
-    "first_seen": "2026-12-08T08:10:59.264911+00:00",
-    "last_seen": "2026-12-08T08:10:59.264911+00:00",
-    "archived_at": "2026-12-09T07:39:54.885509+00:00",
-    "match_score": 59
   },
   {
     "dedup_key": "6d6c0fb8fd95aa38",
@@ -119958,42 +119994,6 @@
     "title": "新媒体助理",
     "location": "湖南",
     "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=EfpEGNFtARfndrjxYtP161",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "79e1a947212d5373",
-    "source_id": "gov-ncss",
-    "company_name": "株洲腾跃房地产经纪有限责任公司",
-    "title": "储备店长",
-    "location": "湖南",
-    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=BNzFVh3Wm9Me9dxNWcZxQ4",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "6690b40250544e36",
-    "source_id": "gov-ncss",
-    "company_name": "株洲腾跃房地产经纪有限责任公司",
-    "title": "置业顾问",
-    "location": "湖南",
-    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=VTVziHwHtvojM4UiEFyJDh",
-    "first_seen": "2026-09-09T01:03:22.991738+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "9896bcf697366ea9",
-    "source_id": "gov-ncss",
-    "company_name": "株洲腾跃房地产经纪有限责任公司",
-    "title": "人事专员",
-    "location": "湖南",
-    "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=XAuDBJpMXKpMUqn4EgJCUV",
     "first_seen": "2026-09-09T01:03:22.991738+00:00",
     "last_seen": "2026-09-09T01:03:22.991738+00:00",
     "archived_at": "2026-09-10T00:51:29.885800+00:00",
