@@ -1,5 +1,17 @@
 [
   {
+    "dedup_key": "743c62d46f4421a0",
+    "source_id": "edu-sysu",
+    "company_name": "电商独角兽-掌上先机/慧策",
+    "title": "电商独角兽-掌上先机/慧策-校园招聘",
+    "location": "中山大学·南校园",
+    "official_url": "https://career.sysu.edu.cn/campus/view/id/998103",
+    "first_seen": "2026-12-24T03:13:39.571168+00:00",
+    "last_seen": "2026-12-26T02:57:58.252323+00:00",
+    "archived_at": "2026-12-27T02:32:45.629925+00:00",
+    "match_score": 34
+  },
+  {
     "dedup_key": "426d9e5bed304dbc",
     "source_id": "gov-mohrss",
     "company_name": "湖南省国创电力有限公司",
@@ -119983,18 +119995,6 @@
     "location": "China - Shanghai - Shanghai",
     "official_url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Shanghai---Shanghai/---_4963012",
     "first_seen": "2026-09-03T00:57:32.960705+00:00",
-    "last_seen": "2026-09-09T01:03:22.991738+00:00",
-    "archived_at": "2026-09-10T00:51:29.885800+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "d26369093f7caa20",
-    "source_id": "wd-pfizer",
-    "company_name": "辉瑞",
-    "title": "PGS-Wuxi-生产部-操作员Ⅰ",
-    "location": "China - Jiangsu - Wuxi",
-    "official_url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Jiangsu---Wuxi/PGS-Wuxi---_4962223",
-    "first_seen": "2026-08-28T06:46:09.304936+00:00",
     "last_seen": "2026-09-09T01:03:22.991738+00:00",
     "archived_at": "2026-09-10T00:51:29.885800+00:00",
     "match_score": 0
