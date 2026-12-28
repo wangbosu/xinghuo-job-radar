@@ -1,6 +1,6 @@
-# Job Radar｜2026-12-27 新增机会
+# Job Radar｜2026-12-28 新增机会
 
-未推新增 1 条，其中 27届 1 条。
+未推新增 1 条，其中 27届 0 条。
 重点候选 0 条；非互联网产品/数据 0 条；7天内截止 0 条。
 
 信息台：https://wangbosu.github.io/xinghuo-job-radar/
