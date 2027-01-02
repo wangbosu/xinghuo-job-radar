@@ -1,5 +1,89 @@
 [
   {
+    "dedup_key": "d8f038ba419c8dd8",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 激光工艺研发工程师",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f881e71196a618f43807",
+    "first_seen": "2027-01-01T03:47:29.421705+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "b717590b86d05933",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 客户项目工程师-韩语",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d9a0443154813049a762b",
+    "first_seen": "2027-01-01T03:47:29.421705+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 70
+  },
+  {
+    "dedup_key": "6a717a59b6e022e0",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 客户项目工程师-英语",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d98df43154813049a75dd",
+    "first_seen": "2027-01-01T03:47:29.421705+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 70
+  },
+  {
+    "dedup_key": "1e85b47fdda210cb",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 流体仿真工程师",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6ae9a0980a8d6d7843798c0b",
+    "first_seen": "2027-01-01T03:47:29.421705+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "fbf6ad6b0b40dd52",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 结构仿真工程师",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f6771a94d53097a001e4",
+    "first_seen": "2026-12-02T18:13:05.162750+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 65
+  },
+  {
+    "dedup_key": "a970ad12774bf1ac",
+    "source_id": "cn-catl",
+    "company_name": "宁德时代",
+    "title": "2027届秋招 国际关务专员",
+    "location": "宁德市",
+    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6af11540e71196a618e66c31",
+    "first_seen": "2026-11-09T02:38:46.140768+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 75
+  },
+  {
+    "dedup_key": "3686cc023e2a1383",
+    "source_id": "gov-mohrss",
+    "company_name": "浙江得乐康食品股份有限公司",
+    "title": "技术管培生",
+    "location": "浙江省仙居县",
+    "official_url": "https://www.zjhr.com/010/client/index7.jsp?column1=8a129366a2c0e02e01a2c49b3113402e&column2=1&t=1574133601459",
+    "first_seen": "2027-01-01T03:47:29.421705+00:00",
+    "last_seen": "2027-01-01T03:47:29.421705+00:00",
+    "archived_at": "2027-01-02T03:27:41.105619+00:00",
+    "match_score": 24
+  },
+  {
     "dedup_key": "cc75107e39a27785",
     "source_id": "cn-iguopin",
     "company_name": "上海恩三青年发展促进中心",
@@ -372,42 +456,6 @@
     "match_score": 43
   },
   {
-    "dedup_key": "d8f038ba419c8dd8",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 激光工艺研发工程师",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f881e71196a618f43807",
-    "first_seen": "2026-12-24T03:13:39.571168+00:00",
-    "last_seen": "2026-12-30T03:30:15.954200+00:00",
-    "archived_at": "2026-12-31T03:41:34.257147+00:00",
-    "match_score": 65
-  },
-  {
-    "dedup_key": "b717590b86d05933",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 客户项目工程师-韩语",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d9a0443154813049a762b",
-    "first_seen": "2026-12-24T03:13:39.571168+00:00",
-    "last_seen": "2026-12-30T03:30:15.954200+00:00",
-    "archived_at": "2026-12-31T03:41:34.257147+00:00",
-    "match_score": 70
-  },
-  {
-    "dedup_key": "6a717a59b6e022e0",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 客户项目工程师-英语",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d98df43154813049a75dd",
-    "first_seen": "2026-12-24T03:13:39.571168+00:00",
-    "last_seen": "2026-12-30T03:30:15.954200+00:00",
-    "archived_at": "2026-12-31T03:41:34.257147+00:00",
-    "match_score": 70
-  },
-  {
     "dedup_key": "b977fa770e0a63a3",
     "source_id": "edu-sysu",
     "company_name": "中山大学2027届毕业生秋季“智慧湾区”重点行业领域专场招聘会（深圳校区）",
@@ -454,18 +502,6 @@
     "last_seen": "2026-12-30T03:30:15.954200+00:00",
     "archived_at": "2026-12-31T03:41:34.257147+00:00",
     "match_score": 74
-  },
-  {
-    "dedup_key": "1e85b47fdda210cb",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 流体仿真工程师",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6ae9a0980a8d6d7843798c0b",
-    "first_seen": "2026-11-04T02:59:54.208186+00:00",
-    "last_seen": "2026-12-30T03:30:15.954200+00:00",
-    "archived_at": "2026-12-31T03:41:34.257147+00:00",
-    "match_score": 65
   },
   {
     "dedup_key": "a129156c39255f5c",
@@ -5350,18 +5386,6 @@
     "last_seen": "2026-11-27T05:15:20.091618+00:00",
     "archived_at": "2026-12-01T12:01:57.011763+00:00",
     "match_score": 21
-  },
-  {
-    "dedup_key": "fbf6ad6b0b40dd52",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 结构仿真工程师",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6b04f6771a94d53097a001e4",
-    "first_seen": "2026-11-28T04:43:45.549382+00:00",
-    "last_seen": "2026-11-29T03:44:12.439848+00:00",
-    "archived_at": "2026-12-01T11:45:40.317575+00:00",
-    "match_score": 65
   },
   {
     "dedup_key": "a54cbfac779ebf79",
@@ -22531,18 +22555,6 @@
     "location": "宁德市",
     "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a964001e804fa0faef6bddf",
     "first_seen": "2026-09-05T00:37:32.592380+00:00",
-    "last_seen": "2026-10-12T23:29:14.615505+00:00",
-    "archived_at": "2026-10-13T23:37:21.172202+00:00",
-    "match_score": 75
-  },
-  {
-    "dedup_key": "a970ad12774bf1ac",
-    "source_id": "cn-catl",
-    "company_name": "宁德时代",
-    "title": "2027届秋招 国际关务专员",
-    "location": "宁德市",
-    "official_url": "https://zhaopin.atlbattery.com/SU5ff30f5b9b0d78e6f4283a0b/pb/posDetail.html?postId=6a7d710643154813049a5996",
-    "first_seen": "2026-08-13T23:39:24.142645+00:00",
     "last_seen": "2026-10-12T23:29:14.615505+00:00",
     "archived_at": "2026-10-13T23:37:21.172202+00:00",
     "match_score": 75
@@ -40699,18 +40711,6 @@
     "location": "湖南",
     "official_url": "https://www.ncss.cn/student/jobs/jobsdetail/index.html?jobId=YSUztQnqKnBqB5GT6xEKhK",
     "first_seen": "2026-09-17T23:21:11.101393+00:00",
-    "last_seen": "2026-09-17T23:21:11.101393+00:00",
-    "archived_at": "2026-09-18T23:23:58.066621+00:00",
-    "match_score": 24
-  },
-  {
-    "dedup_key": "3686cc023e2a1383",
-    "source_id": "gov-mohrss",
-    "company_name": "浙江得乐康食品股份有限公司",
-    "title": "技术管培生",
-    "location": "浙江省仙居县",
-    "official_url": "https://www.zjhr.com/010/client/index7.jsp?column1=8a129366a084dba501a08917dc641e9d&column2=1&t=1574133601459",
-    "first_seen": "2026-09-16T23:24:29.076302+00:00",
     "last_seen": "2026-09-17T23:21:11.101393+00:00",
     "archived_at": "2026-09-18T23:23:58.066621+00:00",
     "match_score": 24
